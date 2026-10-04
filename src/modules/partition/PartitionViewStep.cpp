@@ -26,6 +26,7 @@
 #include "Branding.h"
 #include "GlobalStorage.h"
 #include "JobQueue.h"
+#include "ViewManager.h"
 #include "utils/Gui.h"
 #include "utils/Logger.h"
 #include "utils/QtCompat.h"
@@ -547,6 +548,38 @@ shouldWarnForNotEncryptedBoot( const Config* config, const PartitionCoreModule* 
     return false;
 }
 
+// Alongside and Replace reuse an existing ESP, and one made by Windows is often
+// 100 or 260 MiB, which the boot files and their snapshot copies soon fill.
+static bool
+isSmallSharedEsp( const Config* config, const Partition* esp )
+{
+    using Calamares::Units::operator""_MiB;
+
+    const auto choice = config->installChoice();
+    if ( !esp || !PartUtils::isEfiSystem()
+         || ( choice != Config::InstallChoice::Alongside && choice != Config::InstallChoice::Replace ) )
+    {
+        return false;
+    }
+
+    const qint64 warnBelow = std::min( 512_MiB, PartUtils::efiFilesystemRecommendedSize() );
+    if ( esp->capacity() > 0 && esp->capacity() < warnBelow )
+    {
+        cWarning() << "Shared EFI system partition" << esp->partitionPath() << "is only"
+                   << Calamares::BytesToMiB( esp->capacity() ) << "MiB";
+        return true;
+    }
+    return false;
+}
+
+// onLeave() runs for Back as well, after the ViewManager has already moved on.
+static bool
+isLeavingForward( Calamares::ViewStep* step )
+{
+    const auto* vm = Calamares::ViewManager::instance();
+    return vm && vm->currentStepIndex() > vm->viewSteps().indexOf( step );
+}
+
 static PartitionViewStep::FSConflictEntry
 calcFSConflictEntry( PartitionCoreModule* core, PartitionModel* partModel, QModelIndex partFsIdx, QModelIndex partMountPointIdx, QStringList mountPointList )
 {
@@ -706,6 +739,38 @@ PartitionViewStep::onLeave()
     if ( m_widget->currentWidget() == m_choicePage )
     {
         m_choicePage->onLeave();
+
+        const Partition* esp = m_choicePage->selectedEfiSystemPartition();
+        if ( isLeavingForward( this ) && isSmallSharedEsp( m_config, esp ) )
+        {
+            const QString productName = Calamares::Branding::instance()->shortProductName();
+            const QString message = tr( "Small EFI system partition", "@title" );
+            QString description
+                = tr( "The EFI system partition at <strong>%1</strong>, which %3 would share, is only %2 MiB. "
+                      "%3 keeps its boot files there, plus copies for starting from snapshots, and updates "
+                      "rewrite them. A partition this small can run out of room during installation or an "
+                      "update.",
+                      "@info" )
+                      .arg( esp->partitionPath() )
+                      .arg( Calamares::BytesToMiB( esp->capacity() ) )
+                      .arg( productName );
+            if ( m_config->allowManualPartitioning() )
+            {
+                description += QStringLiteral( "<br/><br/>" )
+                    + tr( "To give %1 its own EFI system partition of at least %2 MiB, go back and choose "
+                          "<strong>Manual partitioning</strong>.",
+                          "@info" )
+                          .arg( productName )
+                          .arg( Calamares::BytesToMiB( PartUtils::efiFilesystemRecommendedSize() ) );
+            }
+            description += QStringLiteral( "<br/><br/>" )
+                + tr( "You can continue with this EFI system "
+                      "partition configuration but your system may fail to start." );
+
+            QMessageBox mb( QMessageBox::Warning, message, description, QMessageBox::Ok, m_choicePage );
+            Calamares::fixButtonLabels( &mb );
+            mb.exec();
+        }
         return;
     }
 

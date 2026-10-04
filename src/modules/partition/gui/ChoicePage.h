@@ -45,6 +45,7 @@ class PartitionLabelsView;
 class PartitionCoreModule;
 
 class Device;
+class Partition;
 
 using SwapChoiceSet = Config::SwapChoiceSet;
 
@@ -78,6 +79,9 @@ public:
      * @brief onLeave runs when control passes from this page to another one.
      */
     void onLeave();
+
+    /// @brief The ESP that Alongside and Replace share, as onLeave() picks it; nullptr if none
+    Partition* selectedEfiSystemPartition() const;
 
     /**
      * @brief applyActionChoice reacts to a choice of partitioning mode.

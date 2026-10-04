@@ -714,22 +714,15 @@ ChoicePage::onLeave()
          && ( m_config->installChoice() == InstallChoice::Alongside
               || m_config->installChoice() == InstallChoice::Replace ) )
     {
-        QList< Partition* > efiSystemPartitions = m_core->efiSystemPartitions();
-        if ( efiSystemPartitions.count() == 1 )
+        Partition* esp = selectedEfiSystemPartition();
+        if ( esp )
         {
             PartitionInfo::setMountPoint(
-                efiSystemPartitions.first(),
-                Calamares::JobQueue::instance()->globalStorage()->value( "efiSystemPartition" ).toString() );
-        }
-        else if ( efiSystemPartitions.count() > 1 && m_efiComboBox )
-        {
-            PartitionInfo::setMountPoint(
-                efiSystemPartitions.at( m_efiComboBox->currentIndex() ),
-                Calamares::JobQueue::instance()->globalStorage()->value( "efiSystemPartition" ).toString() );
+                esp, Calamares::JobQueue::instance()->globalStorage()->value( "efiSystemPartition" ).toString() );
         }
         else
         {
-            cError() << "cannot set up EFI system partition.\nESP count:" << efiSystemPartitions.count()
+            cError() << "cannot set up EFI system partition.\nESP count:" << m_core->efiSystemPartitions().count()
                      << "\nm_efiComboBox:" << m_efiComboBox;
         }
     }
@@ -760,6 +753,21 @@ ChoicePage::onLeave()
             }
         }
     }
+}
+
+Partition*
+ChoicePage::selectedEfiSystemPartition() const
+{
+    const QList< Partition* > efiSystemPartitions = m_core->efiSystemPartitions();
+    if ( efiSystemPartitions.count() == 1 )
+    {
+        return efiSystemPartitions.first();
+    }
+    if ( efiSystemPartitions.count() > 1 && m_efiComboBox )
+    {
+        return efiSystemPartitions.value( m_efiComboBox->currentIndex(), nullptr );
+    }
+    return nullptr;
 }
 
 void
