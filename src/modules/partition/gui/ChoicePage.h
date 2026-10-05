@@ -80,7 +80,7 @@ public:
      */
     void onLeave();
 
-    /// @brief The ESP that Alongside and Replace share, as onLeave() picks it; nullptr if none
+    /// @brief The ESP that Alongside and Replace share, as onLeave() picks it; nullptr otherwise
     Partition* selectedEfiSystemPartition() const;
 
     /**

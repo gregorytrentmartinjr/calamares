@@ -758,6 +758,11 @@ ChoicePage::onLeave()
 Partition*
 ChoicePage::selectedEfiSystemPartition() const
 {
+    const auto choice = m_config->installChoice();
+    if ( choice != InstallChoice::Alongside && choice != InstallChoice::Replace )
+    {
+        return nullptr;
+    }
     const QList< Partition* > efiSystemPartitions = m_core->efiSystemPartitions();
     if ( efiSystemPartitions.count() == 1 )
     {
