@@ -597,6 +597,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>Bạn có thực sự muốn hủy quá trình cài đặt hiện tại không?
 Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>Thiết lập ngay</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>Cài đặt ngay</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>Quay lại</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>Thiết lập</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>Cài đặt</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>Tiếp theo</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>Quay lại</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>Xong</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>Hủy</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -636,6 +681,10 @@ Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.<
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 cài đặt hệ điều hành</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>Thiết lập %1</translation>
     </message>
   </context>
   <context>
@@ -839,6 +888,25 @@ Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.<
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;Chọn một phân vùng bên dưới để thu nhỏ, rồi kéo thanh phía dưới để đổi kích thước&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Ổ đĩa &lt;strong&gt;%1&lt;/strong&gt; có phân vùng hệ thống EFI, nên hệ thống trên đó rất có thể khởi động ở chế độ UEFI, nhưng trình cài đặt này được khởi động ở chế độ BIOS (cũ). Hãy khởi động lại và chọn mục UEFI của trình cài đặt trong menu khởi động. Để cài đặt ở chế độ BIOS, hãy phân vùng thủ công và tạo một phân vùng nhỏ chưa định dạng (ít nhất 1 MiB), có bật cờ &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Ổ đĩa &lt;strong&gt;%1&lt;/strong&gt; có bảng phân vùng GPT, nên trên máy tính này, trình nạp khởi động cần một phân vùng khởi động BIOS trên ổ đĩa đó, nhưng chưa có phân vùng phù hợp. Hãy phân vùng thủ công và tạo một phân vùng nhỏ chưa định dạng (ít nhất 1 MiB), có bật cờ &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>Trình nạp khởi động sẽ ghi vào phân vùng đầu tiên có cờ &lt;strong&gt;%2&lt;/strong&gt; trên &lt;strong&gt;%1&lt;/strong&gt; và ghi đè lên &lt;strong&gt;%3&lt;/strong&gt;. Hãy dùng chức năng phân vùng thủ công để bỏ cờ trên phân vùng đó.</translation>
     </message>
   </context>
   <context>
@@ -1168,6 +1236,16 @@ Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.<
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Đang thiết lập Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>Đang hoàn tất thiết lập…</translation>
     </message>
   </context>
   <context>
@@ -1629,6 +1707,16 @@ Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.<
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng dùng cho / phải được định dạng, nhưng tùy chọn Định dạng sẽ khiến phân vùng này không còn được mã hóa. Để giữ mã hóa cho /, hãy xóa phân vùng này và tạo phân vùng mới có chọn Mã hóa.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng dùng cho / phải được định dạng. Hãy chọn Định dạng thay vì Giữ.</translation>
     </message>
   </context>
   <context>
@@ -3134,6 +3222,21 @@ Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.<
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3253,6 +3356,106 @@ Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.<
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>Bảng phân vùng trên %1 đã có %2 phân vùng chính và không thể thêm được nữa. Vui lòng xóa một phân vùng chính và thêm một phân vùng mở rộng, thay vào đó.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Thêm phân vùng hệ thống EFI: một phân vùng FAT32 (hoặc FAT16) được gắn tại &lt;strong&gt;%1&lt;/strong&gt; và có bật cờ &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng hệ thống EFI tại &lt;strong&gt;%1&lt;/strong&gt; không được mã hóa, vì phần sụn đọc phân vùng này trước khi mở khóa bất kỳ phân vùng nào.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>Phân vùng hệ thống EFI tại &lt;strong&gt;%1&lt;/strong&gt; phải được định dạng là FAT32 (hoặc FAT16).</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng hệ thống EFI tại &lt;strong&gt;%1&lt;/strong&gt; nằm trên &lt;strong&gt;%2&lt;/strong&gt;, ổ đĩa này không có bảng phân vùng GPT. Hãy đặt phân vùng hệ thống EFI trên ổ đĩa GPT để có thể đánh dấu cho phần sụn tìm thấy.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng hệ thống EFI tại &lt;strong&gt;%1&lt;/strong&gt; cần bật cờ &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>Thêm một phân vùng riêng được gắn tại &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (hoặc FAT16), không mã hóa và có dung lượng ít nhất %1 MiB. Trên máy tính này, trình nạp khởi động khởi động hệ thống từ đó.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/boot&lt;/strong&gt; không được mã hóa, vì trình nạp khởi động đọc phân vùng này trước khi mở khóa bất kỳ phân vùng nào.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/boot&lt;/strong&gt; phải được định dạng là FAT32 (hoặc FAT16).</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/boot&lt;/strong&gt; phải có dung lượng ít nhất %1 MiB.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/boot&lt;/strong&gt; không thể là ổ đĩa logic LVM. Hãy dùng phân vùng thông thường.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/boot&lt;/strong&gt; không thể nằm trên RAID phần mềm. Hãy dùng phân vùng thông thường.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Ổ đĩa &lt;strong&gt;%1&lt;/strong&gt; chứa &lt;strong&gt;/boot&lt;/strong&gt; có bảng phân vùng GPT, nên trình nạp khởi động cũng cần một phân vùng khởi động BIOS trên đó. Hãy tạo một phân vùng nhỏ chưa định dạng (ít nhất 1 MiB) trên ổ đĩa đó, có bật cờ &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>Phân vùng mới</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>Trình nạp khởi động sẽ ghi vào phân vùng đầu tiên có cờ &lt;strong&gt;%2&lt;/strong&gt; trên &lt;strong&gt;%1&lt;/strong&gt; và ghi đè lên &lt;strong&gt;%3&lt;/strong&gt;. Hãy bỏ cờ trên phân vùng đó, hoặc để phân vùng chưa định dạng, không mã hóa và không có điểm gắn kết.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>Thêm phân vùng được gắn tại &lt;strong&gt;/&lt;/strong&gt; cho hệ thống.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/&lt;/strong&gt; không thể là ổ đĩa logic LVM. Hãy dùng phân vùng thông thường; bạn vẫn có thể mã hóa phân vùng đó.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/&lt;/strong&gt; không thể nằm trên RAID phần mềm. Hãy dùng phân vùng thông thường; bạn vẫn có thể mã hóa phân vùng đó.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng đã mã hóa được gắn tại &lt;strong&gt;/&lt;/strong&gt; phải được định dạng, nhưng tùy chọn Định dạng sẽ khiến phân vùng không còn được mã hóa. Để giữ mã hóa cho /, hãy xóa phân vùng đó và tạo phân vùng mới có chọn &lt;strong&gt;Mã hóa&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng được gắn tại &lt;strong&gt;/&lt;/strong&gt; phải được định dạng. Hãy chỉnh sửa và chọn Định dạng thay vì Giữ.</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>Để tiếp tục, bố cục phân vùng cần các thay đổi sau:</translation>
     </message>
   </context>
   <context>
@@ -3445,6 +3648,21 @@ Trình cài đặt sẽ thoát và tất cả các thay đổi sẽ bị mất.<
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>Không có phân vùng để cài đặt.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>Phân vùng hệ thống EFI nhỏ</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>Phân vùng hệ thống EFI tại &lt;strong&gt;%1&lt;/strong&gt;, mà %3 sẽ dùng chung, chỉ có %2 MiB. %3 lưu các tệp khởi động cùng bản sao để khởi động từ ảnh chụp nhanh tại đó; các bản cập nhật sẽ ghi lại chúng. Phân vùng nhỏ như vậy có thể hết chỗ trong khi cài đặt hoặc cập nhật.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>Để %1 có phân vùng hệ thống EFI riêng với dung lượng ít nhất %2 MiB, hãy quay lại và chọn &lt;strong&gt;Phân vùng thủ công&lt;/strong&gt;.</translation>
     </message>
   </context>
   <context>
@@ -5368,6 +5586,67 @@ The vertical scrollbar is adjustable, current width set to 10.</source>
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>Ủng hộ</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>Bắt đầu thôi</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>Bạn muốn chuẩn bị hệ thống mới như thế nào? Hãy chọn tùy chọn phù hợp với cách bạn sử dụng máy tính. Bạn luôn có thể thêm hoặc gỡ ứng dụng sau.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>Ứng dụng mặc định</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>Mọi thứ bạn cần cho trải nghiệm máy tính để bàn đầy đủ. Phù hợp với người mới dùng Linux, máy tính gia đình hoặc bất kỳ ai muốn có hệ thống đầy đủ ngay từ đầu.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>Tự chọn ứng dụng</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>Tự chọn từ danh sách ứng dụng Linux phổ biến đã được tuyển chọn. Phù hợp nếu bạn biết mình cần gì hoặc muốn chọn chính xác những gì sẽ được cài đặt.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>Chế độ máy chơi game</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>Các ứng dụng giống tùy chọn mặc định, nhưng máy tính khởi động thẳng vào chế độ gamescope của Steam như máy chơi game. Bạn có thể chuyển sang màn hình nền và thay đổi lựa chọn này bất cứ lúc nào trong phần Thiết lập chế độ chơi game. Cách cài đặt này có thể mất thêm vài phút.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>Chỉ hệ điều hành</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>Khởi đầu gọn nhẹ chỉ với hệ thống cơ bản và môi trường máy tính để bàn. Dành cho người dùng có kinh nghiệm muốn tự xây dựng cấu hình từ đầu.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>Bắt đầu</translation>
     </message>
   </context>
 </TS>

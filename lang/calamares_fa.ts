@@ -603,6 +603,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>واقعاً می خواهید فرایند نصب فعلی را لغو کنید؟
 نصب‌کننده بسته شده و تمامی تغییرات از بین خواهند رفت.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>اکنون راه‌اندازی شود</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>اکنون نصب شود</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>بازگشت</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>راه اندازی</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>نصب</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>بعدی</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>بازگشت</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>انجام شد.</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>لغو</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -642,6 +687,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>نصب‌کنندهٔ %1</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>راه‌اندازی %1</translation>
     </message>
   </context>
   <context>
@@ -845,6 +894,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;پارتیشنی را در پایین برای کوچک کردن انتخاب کنید، سپس نوار پایینی را بکشید تا اندازهٔ آن تغییر کند&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>دیسک &lt;strong&gt;%1&lt;/strong&gt; پارتیشن سیستمی EFI دارد، بنابراین سیستم روی آن احتمالاً در حالت UEFI راه‌اندازی می‌شود، اما این نصاب در حالت BIOS (قدیمی) اجرا شده است. دوباره راه‌اندازی کنید و در منوی بوت، گزینهٔ UEFI نصاب را انتخاب کنید. برای نصب در حالت BIOS، با پارتیشن‌بندی دستی یک پارتیشن کوچک و قالب‌بندی‌نشده (دست‌کم 1 MiB) با پرچم &lt;strong&gt;%2&lt;/strong&gt; بسازید.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>دیسک &lt;strong&gt;%1&lt;/strong&gt; جدول پارتیشن GPT دارد، بنابراین در این رایانه، بارگذار راه‌اندازی به پارتیشن بوت BIOS روی این دیسک نیاز دارد، اما پارتیشن مناسبی وجود ندارد. با پارتیشن‌بندی دستی یک پارتیشن کوچک و قالب‌بندی‌نشده (دست‌کم 1 MiB) با پرچم &lt;strong&gt;%2&lt;/strong&gt; بسازید.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>بارگذار راه‌اندازی در نخستین پارتیشن دارای پرچم &lt;strong&gt;%2&lt;/strong&gt; روی &lt;strong&gt;%1&lt;/strong&gt; نوشته می‌شود و &lt;strong&gt;%3&lt;/strong&gt; را بازنویسی خواهد کرد. با پارتیشن‌بندی دستی این پرچم را از آن پارتیشن بردارید.</translation>
     </message>
   </context>
   <context>
@@ -1174,6 +1242,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>در حال راه‌اندازی Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>در حال تکمیل راه‌اندازی…</translation>
     </message>
   </context>
   <context>
@@ -1635,6 +1713,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>پارتیشنی که برای / استفاده می‌شود باید قالب‌بندی شود، اما گزینهٔ «قالب‌بندی» این پارتیشن را بدون رمزنگاری باقی می‌گذارد. برای حفظ رمزنگاری /، این پارتیشن را حذف کنید و پارتیشن تازه‌ای با گزینهٔ «رمزنگاری» بسازید.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>پارتیشنی که برای / استفاده می‌شود باید قالب‌بندی شود. به‌جای «نگه‌داری»، «قالب‌بندی» را انتخاب کنید.</translation>
     </message>
   </context>
   <context>
@@ -3145,6 +3233,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1 %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3264,6 +3367,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>جدول پارتیشن در٪ 1 از قبل دارای٪ 2 پارتیشن اصلی است و دیگر نمی توان آن را اضافه کرد. لطفاً یک پارتیشن اصلی را حذف کنید و به جای آن یک پارتیشن توسعه یافته اضافه کنید.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>یک پارتیشن سیستمی EFI اضافه کنید: پارتیشن FAT32 (یا FAT16) با نقطهٔ اتصال &lt;strong&gt;%1&lt;/strong&gt; و پرچم &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن سیستمی EFI در &lt;strong&gt;%1&lt;/strong&gt; نمی‌تواند رمزنگاری شود، زیرا میان‌افزار پیش از باز شدن قفل هر پارتیشنی آن را می‌خواند.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>پارتیشن سیستمی EFI در &lt;strong&gt;%1&lt;/strong&gt; باید با FAT32 (یا FAT16) قالب‌بندی شود.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن سیستمی EFI در &lt;strong&gt;%1&lt;/strong&gt; روی &lt;strong&gt;%2&lt;/strong&gt; قرار دارد که جدول پارتیشن GPT ندارد. پارتیشن سیستمی EFI را روی دیسک GPT قرار دهید تا بتوان آن را برای شناسایی توسط میان‌افزار علامت‌گذاری کرد.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن سیستمی EFI در &lt;strong&gt;%1&lt;/strong&gt; باید پرچم &lt;strong&gt;%2&lt;/strong&gt; داشته باشد.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>یک پارتیشن جدا با نقطهٔ اتصال &lt;strong&gt;/boot&lt;/strong&gt; اضافه کنید: FAT32 (یا FAT16)، بدون رمزنگاری و با اندازهٔ دست‌کم %1 MiB. در این رایانه، بارگذار راه‌اندازی سیستم را از آنجا اجرا می‌کند.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/boot&lt;/strong&gt; نمی‌تواند رمزنگاری شود، زیرا بارگذار راه‌اندازی پیش از باز شدن قفل هر پارتیشنی آن را می‌خواند.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/boot&lt;/strong&gt; باید با FAT32 (یا FAT16) قالب‌بندی شود.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/boot&lt;/strong&gt; باید دست‌کم %1 MiB باشد.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/boot&lt;/strong&gt; نمی‌تواند یک حجم منطقی LVM باشد. از یک پارتیشن معمولی استفاده کنید.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/boot&lt;/strong&gt; نمی‌تواند روی RAID نرم‌افزاری باشد. از یک پارتیشن معمولی استفاده کنید.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>دیسک &lt;strong&gt;%1&lt;/strong&gt; که &lt;strong&gt;/boot&lt;/strong&gt; روی آن قرار دارد، جدول پارتیشن GPT دارد؛ بنابراین بارگذار راه‌اندازی به پارتیشن بوت BIOS روی آن نیز نیاز دارد. روی این دیسک یک پارتیشن کوچک و قالب‌بندی‌نشده (دست‌کم 1 MiB) با پرچم &lt;strong&gt;%2&lt;/strong&gt; بسازید.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>پارتیشن جدید</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>بارگذار راه‌اندازی در نخستین پارتیشن دارای پرچم &lt;strong&gt;%2&lt;/strong&gt; روی &lt;strong&gt;%1&lt;/strong&gt; نوشته می‌شود و &lt;strong&gt;%3&lt;/strong&gt; را بازنویسی خواهد کرد. پرچم آن پارتیشن را بردارید، یا آن را به پارتیشنی قالب‌بندی‌نشده، بدون رمزنگاری و بدون نقطهٔ اتصال تبدیل کنید.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>برای سیستم یک پارتیشن با نقطهٔ اتصال &lt;strong&gt;/&lt;/strong&gt; اضافه کنید.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/&lt;/strong&gt; نمی‌تواند یک حجم منطقی LVM باشد. از یک پارتیشن معمولی استفاده کنید؛ همچنان می‌توان آن را رمزنگاری کرد.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/&lt;/strong&gt; نمی‌تواند روی RAID نرم‌افزاری باشد. از یک پارتیشن معمولی استفاده کنید؛ همچنان می‌توان آن را رمزنگاری کرد.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن رمزنگاری‌شدهٔ متصل در &lt;strong&gt;/&lt;/strong&gt; باید قالب‌بندی شود، اما گزینهٔ «قالب‌بندی» آن را بدون رمزنگاری باقی می‌گذارد. برای حفظ رمزنگاری /، آن را حذف کنید و پارتیشن تازه‌ای با گزینهٔ &lt;strong&gt;رمزنگاری&lt;/strong&gt; بسازید.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن متصل‌شده در &lt;strong&gt;/&lt;/strong&gt; باید قالب‌بندی شود. آن را ویرایش کنید و به‌جای «نگه‌داری»، «قالب‌بندی» را انتخاب کنید.</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>برای ادامه، چیدمان پارتیشن‌ها به این تغییرات نیاز دارد:</translation>
     </message>
   </context>
   <context>
@@ -3456,6 +3659,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>هیچ پارتیشنی برای نصب وجود ندارد</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>پارتیشن سیستمی EFI کوچک</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>پارتیشن سیستمی EFI در &lt;strong&gt;%1&lt;/strong&gt; که %3 از آن به‌صورت مشترک استفاده خواهد کرد، فقط %2 MiB است. %3 فایل‌های راه‌اندازی و نسخه‌هایی برای راه‌اندازی از اسنپ‌شات‌ها را آنجا نگه می‌دارد و به‌روزرسانی‌ها آن‌ها را بازنویسی می‌کنند. چنین پارتیشن کوچکی ممکن است هنگام نصب یا به‌روزرسانی با کمبود فضا روبه‌رو شود.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>برای اختصاص یک پارتیشن سیستمی EFI جداگانه با اندازهٔ دست‌کم %2 MiB به %1، برگردید و &lt;strong&gt;پارتیشن‌بندی دستی&lt;/strong&gt; را انتخاب کنید.</translation>
     </message>
   </context>
   <context>
@@ -5382,6 +5600,67 @@ The vertical scrollbar is adjustable, current width set to 10.</source>
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>اعانه</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>شروع کنیم</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>سیستم جدیدتان را چگونه آماده کنیم؟ گزینهٔ مناسب با شیوهٔ استفاده‌تان از رایانه را انتخاب کنید. همیشه می‌توانید برنامه‌ها را بعداً اضافه یا حذف کنید.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>برنامه‌های پیش‌فرض</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>هرآنچه برای یک محیط رومیزی کامل نیاز دارید. مناسب کاربران تازه‌کار Linux، رایانه‌های خانوادگی و کسانی که از همان ابتدا سیستمی کامل می‌خواهند.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>برنامه‌هایتان را انتخاب کنید</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>از میان مجموعه‌ای گلچین‌شده از برنامه‌های محبوب Linux انتخاب کنید. مناسب کسانی که نیازشان را می‌دانند یا می‌خواهند دقیقاً مشخص کنند چه چیزهایی نصب شود.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>حالت کنسول</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>همان برنامه‌های گزینهٔ پیش‌فرض، اما رایانه مانند کنسول بازی مستقیماً در حالت gamescope در Steam راه‌اندازی می‌شود. می‌توانید به میزکار بروید و هر زمان از بخش راه‌اندازی حالت بازی این گزینه را تغییر دهید. این روش نصب ممکن است چند دقیقه بیشتر طول بکشد.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>فقط سیستم‌عامل</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>شروعی تازه با فقط سیستم پایه و میزکار. برای کاربران باتجربه‌ای که ترجیح می‌دهند محیط دلخواهشان را از صفر بسازند.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>شروع کار</translation>
     </message>
   </context>
 </TS>

@@ -603,6 +603,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>Geçerli kurulum işlemini iptal etmeyi gerçekten istiyor musunuz?
 Kurulum programından çıkılacak ve tüm değişiklikler kaybedilecek.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>Şimdi ayarla</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>Şimdi kur</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>Geri dön</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>Ayarla</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>Sistem Kurulumu</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>İleri</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>Geri</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>Tamamlandı</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>İptal</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -642,6 +687,10 @@ Kurulum programından çıkılacak ve tüm değişiklikler kaybedilecek.</transl
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 Kurulum Programı</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>%1 kurulumu</translation>
     </message>
   </context>
   <context>
@@ -845,6 +894,25 @@ Kurulum programından çıkılacak ve tüm değişiklikler kaybedilecek.</transl
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>Önyükleyici konumu:</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;Aşağıdan küçültülecek bölümü seçin, ardından boyutunu değiştirmek için alttaki çubuğu sürükleyin&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; diskinde bir EFI sistem bölümü var. Bu nedenle diskteki sistem büyük olasılıkla UEFI modunda açılıyor, ancak bu kurucu BIOS (eski) modunda başlatıldı. Yeniden başlatıp önyükleme menüsünden kurucunun UEFI girdisini seçin. Bunun yerine BIOS modunda kurmak için elle bölümlemede küçük, biçimlendirilmemiş bir bölüm (en az 1 MiB) oluşturup &lt;strong&gt;%2&lt;/strong&gt; bayrağını ayarlayın.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; diskinde GPT bölüm tablosu var. Bu nedenle bu bilgisayarda önyükleyicinin bu diskte bir BIOS önyükleme bölümüne ihtiyacı var, ancak kullanabileceği bir bölüm yok. Elle bölümlemede küçük, biçimlendirilmemiş bir bölüm (en az 1 MiB) oluşturup &lt;strong&gt;%2&lt;/strong&gt; bayrağını ayarlayın.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>Önyükleyici, &lt;strong&gt;%1&lt;/strong&gt; üzerindeki &lt;strong&gt;%2&lt;/strong&gt; bayraklı ilk bölüme yazılır ve &lt;strong&gt;%3&lt;/strong&gt; üzerine yazacaktır. Elle bölümlemeyi kullanarak bu bölümün bayrağını kaldırın.</translation>
     </message>
   </context>
   <context>
@@ -1175,6 +1243,16 @@ Kurulum sürdürülebilir; ancak bazı özellikler devre dışı bırakılabilir
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>Bağlamsal süreç işleri gerçekleştiriliyor…</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Steam Big Picture ayarlanıyor…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>Kurulum tamamlanıyor…</translation>
     </message>
   </context>
   <context>
@@ -1636,6 +1714,16 @@ Kurulum sürdürülebilir; ancak bazı özellikler devre dışı bırakılabilir
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>%1 bölümünün şifresi verilen parola ile çözülemedi. &lt;br/&gt;&lt;br/&gt;Bölümü yeniden düzenleyin ve doğru parolayı girin veya silip yeni bir şifreli bölüm oluşturun.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>/ için kullanılan bölümün biçimlendirilmesi gerekir, ancak Biçimlendir seçeneği bu bölümü şifrelenmemiş hâlde bırakır. / bölümünü şifreli tutmak için bu bölümü silip Şifrele seçeneği işaretli yeni bir bölüm oluşturun.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>/ için kullanılan bölümün biçimlendirilmesi gerekir. Tut yerine Biçimlendir seçeneğini seçin.</translation>
     </message>
   </context>
   <context>
@@ -3150,6 +3238,21 @@ Kurulum sürdürülebilir; ancak bazı özellikler devre dışı bırakılabilir
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3269,6 +3372,106 @@ Kurulum sürdürülebilir; ancak bazı özellikler devre dışı bırakılabilir
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>%1 üzerindeki bölüm tablosu halihazırda %2 birincil bölüme sahip ve artık eklenemiyor. Lütfen bir birincil bölümü kaldırın ve bunun yerine genişletilmiş bir bölüm ekleyin.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Bir EFI sistem bölümü ekleyin: &lt;strong&gt;%1&lt;/strong&gt; konumuna bağlanmış, &lt;strong&gt;%2&lt;/strong&gt; bayrağı ayarlı bir FAT32 (veya FAT16) bölümü.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; konumundaki EFI sistem bölümü şifrelenemez; aygıt yazılımı herhangi bir kilit açılmadan önce bu bölümü okur.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; konumundaki EFI sistem bölümü FAT32 (veya FAT16) olarak biçimlendirilmelidir.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; konumundaki EFI sistem bölümü, GPT bölüm tablosu bulunmayan &lt;strong&gt;%2&lt;/strong&gt; üzerindedir. EFI sistem bölümünü, aygıt yazılımının bulabilmesi için işaretlenebileceği bir GPT diskine yerleştirin.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; konumundaki EFI sistem bölümünde &lt;strong&gt;%2&lt;/strong&gt; bayrağı ayarlanmalıdır.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; konumuna bağlanan ayrı bir bölüm ekleyin: FAT32 (veya FAT16), şifrelenmemiş ve en az %1 MiB. Bu bilgisayarda önyükleyici sistemi buradan başlatır.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; konumuna bağlanan bölüm şifrelenemez; önyükleyici herhangi bir kilit açılmadan önce bu bölümü okur.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; konumuna bağlanan bölüm FAT32 (veya FAT16) olarak biçimlendirilmelidir.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; konumuna bağlanan bölüm en az %1 MiB olmalıdır.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; konumuna bağlanan bölüm bir LVM mantıksal birimi olamaz. Normal bir bölüm kullanın.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; konumuna bağlanan bölüm yazılımsal RAID üzerinde olamaz. Normal bir bölüm kullanın.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; bölümünü barındıran &lt;strong&gt;%1&lt;/strong&gt; diskinde GPT bölüm tablosu var; bu nedenle önyükleyicinin burada ayrıca bir BIOS önyükleme bölümüne ihtiyacı var. Diskte küçük, biçimlendirilmemiş bir bölüm (en az 1 MiB) oluşturup &lt;strong&gt;%2&lt;/strong&gt; bayrağını ayarlayın.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>Yeni Bölüm</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>Önyükleyici, &lt;strong&gt;%1&lt;/strong&gt; üzerindeki &lt;strong&gt;%2&lt;/strong&gt; bayraklı ilk bölüme yazılır ve &lt;strong&gt;%3&lt;/strong&gt; üzerine yazacaktır. Bu bölümün bayrağını kaldırın ya da bölümü biçimlendirilmemiş, şifrelenmemiş ve bağlama noktası olmayan bir bölüm hâline getirin.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>Sistem için &lt;strong&gt;/&lt;/strong&gt; konumuna bağlanan bir bölüm ekleyin.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; konumuna bağlanan bölüm bir LVM mantıksal birimi olamaz. Normal bir bölüm kullanın; bu bölüm yine de şifrelenebilir.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; konumuna bağlanan bölüm yazılımsal RAID üzerinde olamaz. Normal bir bölüm kullanın; bu bölüm yine de şifrelenebilir.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; konumuna bağlanan şifreli bölümün biçimlendirilmesi gerekir, ancak Biçimlendir seçeneği bölümü şifrelenmemiş hâlde bırakır. / bölümünü şifreli tutmak için bölümü silip &lt;strong&gt;Şifrele&lt;/strong&gt; seçeneği işaretli yeni bir bölüm oluşturun.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; konumuna bağlanan bölümün biçimlendirilmesi gerekir. Bölümü düzenleyip Tut yerine Biçimlendir seçeneğini seçin.</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>Devam etmek için bölüm düzeninde şu değişiklikler gereklidir:</translation>
     </message>
   </context>
   <context>
@@ -3461,6 +3664,21 @@ Kurulum sürdürülebilir; ancak bazı özellikler devre dışı bırakılabilir
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>Üzerine kurulacak bir bölüm yok.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>Küçük EFI sistem bölümü</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; konumunda %3 tarafından ortak kullanılacak EFI sistem bölümü yalnızca %2 MiB. %3, önyükleme dosyalarını ve anlık görüntülerden başlatma kopyalarını burada tutar; güncellemeler bu dosyaları yeniden yazar. Bu kadar küçük bir bölümde kurulum veya güncelleme sırasında yer kalmayabilir.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>%1 için en az %2 MiB boyutunda ayrı bir EFI sistem bölümü oluşturmak üzere geri dönüp &lt;strong&gt;Elle bölümleme&lt;/strong&gt; seçeneğini seçin.</translation>
     </message>
   </context>
   <context>
@@ -5418,6 +5636,67 @@ Dikey kaydırma çubuğu ayarlanabilir, geçerli genişlik 10’a ayarlıdır.</
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>Bağış</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>Başlayalım</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>Yeni sisteminizi nasıl hazırlayalım? Bilgisayar kullanımınıza uygun seçeneği belirleyin. Uygulamaları daha sonra istediğiniz zaman ekleyebilir veya kaldırabilirsiniz.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>Varsayılan uygulamalar</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>Eksiksiz bir masaüstü deneyimi için gereken her şey. Yeni Linux kullanıcıları, aile bilgisayarları veya ilk andan itibaren tam donanımlı bir sistem isteyenler için idealdir.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>Uygulamalarınızı seçin</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>Özenle seçilmiş popüler Linux uygulamaları arasından seçim yapın. Ne istediğinizi biliyorsanız veya tam olarak nelerin kurulacağına karar vermek istiyorsanız idealdir.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>Konsol modu</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>Varsayılan seçenekle aynı uygulamalar kurulur, ancak bilgisayarınız oyun konsolu gibi doğrudan Steam'in gamescope modunda açılır. Masaüstüne geçebilir ve bu seçimi Oyun Modu Kurulumu'ndan istediğiniz zaman değiştirebilirsiniz. Bu kurulum yöntemi birkaç dakika daha uzun sürebilir.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>Yalnızca işletim sistemi</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>Yalnızca temel sistem ve masaüstüyle temiz bir başlangıç. Kendi düzenini sıfırdan oluşturmayı tercih eden deneyimli kullanıcılar içindir.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>Başlarken</translation>
     </message>
   </context>
 </TS>

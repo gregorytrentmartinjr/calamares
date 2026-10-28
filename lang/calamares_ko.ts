@@ -601,6 +601,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>정말로 현재 설치 프로세스를 취소하시겠습니까?
 설치 관리자가 종료되며 모든 변경은 반영되지 않습니다.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>지금 설정</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>지금 설치</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>뒤로 돌아가기</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>설정</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>설치</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>다음</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>뒤로</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>완료</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>취소</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -640,6 +685,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 설치 관리자</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>%1 설정</translation>
     </message>
   </context>
   <context>
@@ -843,6 +892,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>부트로더 위치:</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;아래에서 축소할 파티션을 선택한 다음 아래쪽 막대를 끌어 크기를 조정하세요&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; 디스크에 EFI 시스템 파티션이 있으므로 해당 시스템은 UEFI 모드로 부팅할 가능성이 높지만, 이 설치 프로그램은 BIOS(레거시) 모드로 시작되었습니다. 다시 시작하고 부팅 메뉴에서 설치 프로그램의 UEFI 항목을 선택하세요. BIOS 모드로 설치하려면 수동 파티션 설정에서 포맷하지 않은 작은 파티션(최소 1 MiB)을 만들고 &lt;strong&gt;%2&lt;/strong&gt; 플래그를 설정하세요.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; 디스크는 GPT 파티션 테이블을 사용하므로 이 컴퓨터의 부트로더에는 해당 디스크의 BIOS 부팅 파티션이 필요하지만, 사용할 수 있는 파티션이 없습니다. 수동 파티션 설정에서 포맷하지 않은 작은 파티션(최소 1 MiB)을 만들고 &lt;strong&gt;%2&lt;/strong&gt; 플래그를 설정하세요.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>부트로더는 &lt;strong&gt;%1&lt;/strong&gt;에서 &lt;strong&gt;%2&lt;/strong&gt; 플래그가 설정된 첫 번째 파티션에 기록되며, &lt;strong&gt;%3&lt;/strong&gt;을(를) 덮어쓰게 됩니다. 수동 파티션 설정에서 해당 파티션의 플래그를 해제하세요.</translation>
     </message>
   </context>
   <context>
@@ -1172,6 +1240,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>컨텍스트 프로세스의 작업 수행하는 중…</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Steam Big Picture 설정 중…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>설정 마무리 중…</translation>
     </message>
   </context>
   <context>
@@ -1633,6 +1711,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>%1 파티션을 지정된 암호 구문으로 해독할 수 없습니다.&lt;br/&gt;&lt;br/&gt;파티션을 다시 편집하고 올바른 암호를 지정하거나 암호화된 파티션을 삭제하고 새로 만듭니다.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>/에 사용할 파티션은 포맷해야 하지만, 포맷을 선택하면 이 파티션이 암호화되지 않은 상태가 됩니다. /의 암호화를 유지하려면 이 파티션을 삭제하고 암호화를 선택하여 새 파티션을 만드세요.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>/에 사용할 파티션은 포맷해야 합니다. 유지 대신 포맷을 선택하세요.</translation>
     </message>
   </context>
   <context>
@@ -3138,6 +3226,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3257,6 +3360,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>%1의 파티션 테이블에는 이미 %2 기본 파티션이 있으므로 더 이상 추가할 수 없습니다. 대신 기본 파티션 하나를 제거하고 확장 파티션을 추가하세요.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>EFI 시스템 파티션을 추가하세요. &lt;strong&gt;%1&lt;/strong&gt;에 마운트한 FAT32(또는 FAT16) 파티션에 &lt;strong&gt;%2&lt;/strong&gt; 플래그를 설정해야 합니다.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt;의 EFI 시스템 파티션은 암호화할 수 없습니다. 펌웨어가 파티션의 잠금을 해제하기 전에 이 파티션을 읽기 때문입니다.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt;의 EFI 시스템 파티션은 FAT32(또는 FAT16)로 포맷해야 합니다.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt;의 EFI 시스템 파티션이 GPT 파티션 테이블이 없는 &lt;strong&gt;%2&lt;/strong&gt;에 있습니다. 펌웨어가 찾을 수 있도록 표시할 수 있는 GPT 디스크에 EFI 시스템 파티션을 배치하세요.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt;의 EFI 시스템 파티션에 &lt;strong&gt;%2&lt;/strong&gt; 플래그를 설정해야 합니다.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt;에 마운트할 별도의 파티션을 추가하세요. FAT32(또는 FAT16)이며 암호화되지 않고 크기가 최소 %1 MiB여야 합니다. 이 컴퓨터에서는 부트로더가 이 파티션에서 시스템을 시작합니다.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt;에 마운트할 파티션은 암호화할 수 없습니다. 부트로더가 파티션의 잠금을 해제하기 전에 이 파티션을 읽기 때문입니다.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt;에 마운트할 파티션은 FAT32(또는 FAT16)로 포맷해야 합니다.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt;에 마운트할 파티션의 크기는 최소 %1 MiB여야 합니다.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt;에 마운트할 파티션은 LVM 논리 볼륨일 수 없습니다. 일반 파티션을 사용하세요.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt;에 마운트할 파티션은 소프트웨어 RAID에 있을 수 없습니다. 일반 파티션을 사용하세요.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt;가 있는 &lt;strong&gt;%1&lt;/strong&gt; 디스크는 GPT 파티션 테이블을 사용하므로 부트로더에는 해당 디스크의 BIOS 부팅 파티션도 필요합니다. 디스크에 포맷하지 않은 작은 파티션(최소 1 MiB)을 만들고 &lt;strong&gt;%2&lt;/strong&gt; 플래그를 설정하세요.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>신규 파티션</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>부트로더는 &lt;strong&gt;%1&lt;/strong&gt;에서 &lt;strong&gt;%2&lt;/strong&gt; 플래그가 설정된 첫 번째 파티션에 기록되며, &lt;strong&gt;%3&lt;/strong&gt;을(를) 덮어쓰게 됩니다. 해당 파티션의 플래그를 해제하거나 포맷하지 않고 암호화하지 않으며 마운트 지점이 없는 파티션으로 만드세요.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>시스템을 위해 &lt;strong&gt;/&lt;/strong&gt;에 마운트할 파티션을 추가하세요.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt;에 마운트할 파티션은 LVM 논리 볼륨일 수 없습니다. 일반 파티션을 사용하세요. 암호화는 계속 사용할 수 있습니다.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt;에 마운트할 파티션은 소프트웨어 RAID에 있을 수 없습니다. 일반 파티션을 사용하세요. 암호화는 계속 사용할 수 있습니다.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt;에 마운트할 암호화된 파티션은 포맷해야 하지만, 포맷을 선택하면 암호화되지 않은 상태가 됩니다. /의 암호화를 유지하려면 파티션을 삭제하고 &lt;strong&gt;암호화&lt;/strong&gt;를 선택하여 새 파티션을 만드세요.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt;에 마운트할 파티션은 포맷해야 합니다. 파티션을 편집하고 유지 대신 포맷을 선택하세요.</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>계속하려면 파티션 구성에 다음 변경이 필요합니다:</translation>
     </message>
   </context>
   <context>
@@ -3449,6 +3652,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>설치를 위한 파티션이 없습니다.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>작은 EFI 시스템 파티션</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>%3에서 함께 사용할 &lt;strong&gt;%1&lt;/strong&gt;의 EFI 시스템 파티션 크기가 %2 MiB에 불과합니다. %3에서는 여기에 부팅 파일과 스냅샷에서 부팅하기 위한 사본을 저장하고, 업데이트 시 해당 파일을 다시 씁니다. 이렇게 작은 파티션은 설치나 업데이트 중에 공간이 부족해질 수 있습니다.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>%1에 최소 %2 MiB 크기의 전용 EFI 시스템 파티션을 만들려면 뒤로 돌아가 &lt;strong&gt;수동 파티션 설정&lt;/strong&gt;을 선택하세요.</translation>
     </message>
   </context>
   <context>
@@ -5407,6 +5625,67 @@ ls -l /home
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>기부</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>시작해 볼까요</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>새 시스템을 어떻게 준비할까요? 컴퓨터 사용 방식에 맞는 옵션을 선택하세요. 앱은 나중에 언제든지 추가하거나 제거할 수 있습니다.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>기본 앱</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>완전한 데스크톱 환경에 필요한 모든 것을 제공합니다. Linux를 처음 사용하는 분, 가족용 컴퓨터 또는 처음부터 모든 기능이 갖춰진 시스템을 원하는 분에게 적합합니다.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>앱 직접 선택</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>엄선된 인기 Linux 애플리케이션 중에서 직접 선택합니다. 필요한 앱이 정해져 있거나 설치할 항목을 정확하게 선택하려는 분에게 적합합니다.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>게임 콘솔 모드</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>기본 옵션과 같은 앱을 설치하지만, 컴퓨터가 게임 콘솔처럼 Steam의 gamescope 모드로 바로 부팅됩니다. 데스크톱으로 전환할 수 있으며 게임 모드 설정에서 언제든지 변경할 수 있습니다. 이 설치 방법은 몇 분 더 걸릴 수 있습니다.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>운영체제만</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>기본 시스템과 데스크톱만 갖춘 깔끔한 환경에서 시작합니다. 자신만의 환경을 처음부터 구성하려는 숙련된 사용자에게 적합합니다.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>시작하기</translation>
     </message>
   </context>
 </TS>

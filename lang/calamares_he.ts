@@ -605,6 +605,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>האם לבטל את תהליך ההתקנה הנוכחי?
 אשף ההתקנה ייסגר וכל השינויים יאבדו.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>הגדרה כעת</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>התקנה כעת</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>חזרה</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>הקמה</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>התקנה</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>הבא</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>חזרה</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>סיום</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>ביטול</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -644,6 +689,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>אשף התקנת %1</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>הגדרת %1</translation>
     </message>
   </context>
   <context>
@@ -847,6 +896,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>מקום מנהל אתחול המערכת:</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;יש לבחור למטה מחיצה לכיווץ, ואז לגרור את הפס התחתון כדי לשנות את גודלה&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>בדיסק &lt;strong&gt;%1&lt;/strong&gt; יש מחיצת מערכת EFI, ולכן המערכת שבו כנראה עולה במצב UEFI, אך תוכנית התקנה זו הופעלה במצב BIOS (מסורתי). יש להפעיל מחדש ולבחור את רשומת ה־UEFI של תוכנית ההתקנה בתפריט האתחול. כדי להתקין במצב BIOS, יש ליצור בחלוקה ידנית מחיצה קטנה ללא מערכת קבצים (לפחות 1 MiB) עם הדגל &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>לדיסק &lt;strong&gt;%1&lt;/strong&gt; יש טבלת מחיצות GPT, ולכן במחשב הזה טוען האתחול זקוק למחיצת אתחול BIOS בדיסק זה, אך אין מחיצה מתאימה. יש ליצור בחלוקה ידנית מחיצה קטנה ללא מערכת קבצים (לפחות 1 MiB) עם הדגל &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>טוען האתחול נכתב למחיצה הראשונה עם הדגל &lt;strong&gt;%2&lt;/strong&gt; ב־&lt;strong&gt;%1&lt;/strong&gt;, וידרוס את &lt;strong&gt;%3&lt;/strong&gt;. יש להסיר את הדגל ממחיצה זו באמצעות חלוקה ידנית.</translation>
     </message>
   </context>
   <context>
@@ -1176,6 +1244,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>מתבצעת משימת הקשר של תהליכים…</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>הגדרת Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>השלמת ההגדרה…</translation>
     </message>
   </context>
   <context>
@@ -1637,6 +1715,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>לא ניתן לפענח את המחיצה %1 עם מילת הצופן שסופקה.&lt;br/&gt;&lt;br/&gt;יש לערוך את המחיצה שוב ולספק את מילת הצופן הנכונה או למחוק וליצור מחיצה מוצפנת חדשה.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>יש לפרמט מחיצה שמשמשת עבור /, אך בחירה באפשרות „אתחול” תשאיר מחיצה זו ללא הצפנה. כדי לשמור על ההצפנה של /, יש למחוק מחיצה זו וליצור מחיצה חדשה עם האפשרות „הצפנה” מסומנת.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>יש לפרמט מחיצה שמשמשת עבור /. יש לבחור ב„אתחול” במקום ב„להשאיר”.</translation>
     </message>
   </context>
   <context>
@@ -3160,6 +3248,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3279,6 +3382,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>לטבלת המחיצות על %1 כבר יש %2 מחיצות עיקריות ואי אפשר להוסיף עוד כאלה. נא להסיר מחיצה עיקרית אחת ולהוסיף מחיצה מורחבת במקום.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>יש להוסיף מחיצת מערכת EFI: מחיצת FAT32 (או FAT16) שמעוגנת ב־&lt;strong&gt;%1&lt;/strong&gt;, עם הדגל &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>אי אפשר להצפין את מחיצת המערכת EFI שב־&lt;strong&gt;%1&lt;/strong&gt;, מכיוון שהקושחה קוראת אותה לפני שחרור הנעילה של מחיצות כלשהן.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>יש לפרמט את מחיצת המערכת EFI שב־&lt;strong&gt;%1&lt;/strong&gt; בתור FAT32 (או FAT16).</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>מחיצת המערכת EFI שב־&lt;strong&gt;%1&lt;/strong&gt; נמצאת על &lt;strong&gt;%2&lt;/strong&gt;, שאין בו טבלת מחיצות GPT. יש למקם את מחיצת המערכת EFI בדיסק GPT, שבו אפשר לסמן אותה כך שהקושחה תמצא אותה.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>למחיצת המערכת EFI שב־&lt;strong&gt;%1&lt;/strong&gt; דרוש הדגל &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>יש להוסיף מחיצה נפרדת שמעוגנת ב־&lt;strong&gt;/boot&lt;/strong&gt;: מסוג FAT32 (או FAT16), ללא הצפנה ובגודל של לפחות %1 MiB. במחשב הזה טוען האתחול מפעיל את המערכת משם.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>אי אפשר להצפין את המחיצה שמעוגנת ב־&lt;strong&gt;/boot&lt;/strong&gt;, מכיוון שטוען האתחול קורא אותה לפני שחרור הנעילה של מחיצות כלשהן.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>יש לפרמט את המחיצה שמעוגנת ב־&lt;strong&gt;/boot&lt;/strong&gt; בתור FAT32 (או FAT16).</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>גודל המחיצה שמעוגנת ב־&lt;strong&gt;/boot&lt;/strong&gt; חייב להיות לפחות %1 MiB.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>המחיצה שמעוגנת ב־&lt;strong&gt;/boot&lt;/strong&gt; אינה יכולה להיות כרך לוגי של LVM. יש להשתמש במחיצה רגילה.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>המחיצה שמעוגנת ב־&lt;strong&gt;/boot&lt;/strong&gt; אינה יכולה להיות על RAID תוכנתי. יש להשתמש במחיצה רגילה.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>לדיסק &lt;strong&gt;%1&lt;/strong&gt;, שמכיל את &lt;strong&gt;/boot&lt;/strong&gt;, יש טבלת מחיצות GPT, ולכן טוען האתחול זקוק גם למחיצת אתחול BIOS בדיסק זה. יש ליצור בו מחיצה קטנה ללא מערכת קבצים (לפחות 1 MiB) עם הדגל &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>מחיצה חדשה</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>טוען האתחול נכתב למחיצה הראשונה עם הדגל &lt;strong&gt;%2&lt;/strong&gt; ב־&lt;strong&gt;%1&lt;/strong&gt;, וידרוס את &lt;strong&gt;%3&lt;/strong&gt;. יש להסיר את הדגל מהמחיצה, או להפוך אותה למחיצה ללא מערכת קבצים, ללא הצפנה וללא נקודת עיגון.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>יש להוסיף עבור המערכת מחיצה שמעוגנת ב־&lt;strong&gt;/&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>המחיצה שמעוגנת ב־&lt;strong&gt;/&lt;/strong&gt; אינה יכולה להיות כרך לוגי של LVM. יש להשתמש במחיצה רגילה; עדיין אפשר להצפין אותה.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>המחיצה שמעוגנת ב־&lt;strong&gt;/&lt;/strong&gt; אינה יכולה להיות על RAID תוכנתי. יש להשתמש במחיצה רגילה; עדיין אפשר להצפין אותה.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>יש לפרמט את המחיצה המוצפנת שמעוגנת ב־&lt;strong&gt;/&lt;/strong&gt;, אך בחירה באפשרות „אתחול” תשאיר אותה ללא הצפנה. כדי לשמור על ההצפנה של /, יש למחוק אותה וליצור מחיצה חדשה עם האפשרות &lt;strong&gt;הצפנה&lt;/strong&gt; מסומנת.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>יש לפרמט את המחיצה שמעוגנת ב־&lt;strong&gt;/&lt;/strong&gt;. יש לערוך אותה ולבחור ב„אתחול” במקום ב„להשאיר”.</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>כדי להמשיך, נדרשים השינויים הבאים במבנה המחיצות:</translation>
     </message>
   </context>
   <context>
@@ -3471,6 +3674,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>אין מחיצות להתקין עליהן.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>מחיצת מערכת EFI קטנה</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>מחיצת המערכת EFI שב־&lt;strong&gt;%1&lt;/strong&gt;, שבה %3 ישתמש במשותף, היא בגודל %2 MiB בלבד. %3 שומר בה את קובצי האתחול ועותקים לאתחול מתמונות מצב, והעדכונים כותבים אותם מחדש. המקום במחיצה קטנה כזאת עלול להיגמר במהלך התקנה או עדכון.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>כדי להקצות ל־%1 מחיצת מערכת EFI משלו בגודל של לפחות %2 MiB, יש לחזור ולבחור ב&lt;strong&gt;חלוקה ידנית למחיצות&lt;/strong&gt;.</translation>
     </message>
   </context>
   <context>
@@ -5429,6 +5647,67 @@ ls -l /home
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>תרומה</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>מתחילים</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>איך להכין את המערכת החדשה? יש לבחור באפשרות המתאימה לאופן השימוש במחשב. תמיד אפשר להוסיף או להסיר יישומים בהמשך.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>יישומי ברירת מחדל</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>כל מה שצריך לחוויית שולחן עבודה מלאה. מתאים למי שרק מתחיל עם Linux, למחשבים משפחתיים או למי שרוצה מערכת מצוידת ומוכנה לשימוש מיד.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>בחירת יישומים</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>בחירה מתוך מבחר יישומי Linux פופולריים. מתאים למי שיודע מה הוא רוצה או מעדיף לבחור בדיוק מה יותקן.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>מצב קונסולת משחקים</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>אותם יישומים כמו באפשרות ברירת המחדל, אבל המחשב עולה ישירות למצב gamescope של Steam, כמו קונסולת משחקים. אפשר לעבור לשולחן העבודה ולשנות זאת בכל עת בהגדרת מצב משחקים. שיטת התקנה זו עשויה להימשך כמה דקות נוספות.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>מערכת הפעלה בלבד</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>התחלה נקייה עם מערכת הבסיס ושולחן העבודה בלבד. למשתמשים מנוסים שמעדיפים לבנות סביבת עבודה משלהם מההתחלה.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>תחילת העבודה</translation>
     </message>
   </context>
 </TS>

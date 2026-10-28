@@ -603,6 +603,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>क्या आप वाकई वर्तमान इंस्टॉल प्रक्रिया रद्द करना चाहते हैं?
 इंस्टॉलर बंद हो जाएगा व सभी बदलाव नष्ट।</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>अभी सेटअप करें</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>अभी इंस्टॉल करें</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>वापस जाएँ</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>सेटअप करें</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>इंस्टॉल करें</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>अगला</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>वापस</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>पूर्ण</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>रद्द करें</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -642,6 +687,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 इंस्टॉलर</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>%1 सेटअप</translation>
     </message>
   </context>
   <context>
@@ -845,6 +894,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;छोटा करने के लिए नीचे कोई पार्टिशन चुनें, फिर उसका आकार बदलने के लिए नीचे की पट्टी खींचें&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>डिस्क &lt;strong&gt;%1&lt;/strong&gt; पर EFI सिस्टम पार्टिशन है, इसलिए उस पर मौजूद सिस्टम संभवतः UEFI मोड में शुरू होता है, लेकिन यह इंस्टॉलर BIOS (लेगेसी) मोड में शुरू किया गया है। दोबारा शुरू करें और बूट मेन्यू में इंस्टॉलर की UEFI एंट्री चुनें। इसके बजाय BIOS मोड में इंस्टॉल करने के लिए, मैन्युअल पार्टिशनिंग में एक छोटा, बिना फ़ॉर्मैट किया हुआ पार्टिशन (कम से कम 1 MiB) बनाएँ और &lt;strong&gt;%2&lt;/strong&gt; फ़्लैग सेट करें।</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>डिस्क &lt;strong&gt;%1&lt;/strong&gt; पर GPT पार्टिशन टेबल है, इसलिए इस कंप्यूटर के बूटलोडर को उस डिस्क पर BIOS बूट पार्टिशन चाहिए, लेकिन कोई उपयुक्त पार्टिशन नहीं है। मैन्युअल पार्टिशनिंग में एक छोटा, बिना फ़ॉर्मैट किया हुआ पार्टिशन (कम से कम 1 MiB) बनाएँ और &lt;strong&gt;%2&lt;/strong&gt; फ़्लैग सेट करें।</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>बूटलोडर &lt;strong&gt;%1&lt;/strong&gt; पर &lt;strong&gt;%2&lt;/strong&gt; फ़्लैग वाले पहले पार्टिशन में लिखा जाता है और &lt;strong&gt;%3&lt;/strong&gt; को ओवरराइट कर देगा। मैन्युअल पार्टिशनिंग में उस पार्टिशन का यह फ़्लैग हटाएँ।</translation>
     </message>
   </context>
   <context>
@@ -1174,6 +1242,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Steam Big Picture का सेटअप हो रहा है…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>सेटअप पूरा हो रहा है…</translation>
     </message>
   </context>
   <context>
@@ -1635,6 +1713,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation type="unfinished"/>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>/ के लिए इस्तेमाल होने वाले पार्टिशन को फ़ॉर्मैट करना ज़रूरी है, लेकिन “फॉर्मेट करें” विकल्प से यह पार्टिशन बिना एन्क्रिप्शन के रह जाएगा। / को एन्क्रिप्टेड रखने के लिए, यह पार्टिशन हटाएँ और एन्क्रिप्ट विकल्प चुनकर नया पार्टिशन बनाएँ।</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>/ के लिए इस्तेमाल होने वाले पार्टिशन को फ़ॉर्मैट करना ज़रूरी है। “रखें” के बजाय “फॉर्मेट करें” चुनें।</translation>
     </message>
   </context>
   <context>
@@ -3149,6 +3237,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1 %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3268,6 +3371,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>%1 पर विभाजन तालिका में पहले से ही %2 मुख्य विभाजन हैं व और अधिक नहीं जोड़ें जा सकते। कृपया एक मुख्य विभाजन को हटाकर उसके स्थान पर एक विस्तृत विभाजन जोड़ें।</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>EFI सिस्टम पार्टिशन जोड़ें: FAT32 (या FAT16) पार्टिशन, जो &lt;strong&gt;%1&lt;/strong&gt; पर माउंट हो और जिसका &lt;strong&gt;%2&lt;/strong&gt; फ़्लैग सेट हो।</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; पर मौजूद EFI सिस्टम पार्टिशन को एन्क्रिप्ट नहीं किया जा सकता, क्योंकि फ़र्मवेयर किसी भी पार्टिशन का लॉक खुलने से पहले इसे पढ़ता है।</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; पर मौजूद EFI सिस्टम पार्टिशन को FAT32 (या FAT16) में फ़ॉर्मैट करना ज़रूरी है।</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; पर मौजूद EFI सिस्टम पार्टिशन &lt;strong&gt;%2&lt;/strong&gt; पर है, जिसमें GPT पार्टिशन टेबल नहीं है। EFI सिस्टम पार्टिशन को GPT डिस्क पर रखें, जहाँ उसे चिह्नित किया जा सके ताकि फ़र्मवेयर उसे ढूँढ सके।</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; पर मौजूद EFI सिस्टम पार्टिशन का &lt;strong&gt;%2&lt;/strong&gt; फ़्लैग सेट होना चाहिए।</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; पर माउंट होने वाला अलग पार्टिशन जोड़ें: FAT32 (या FAT16), बिना एन्क्रिप्शन के और कम से कम %1 MiB का। इस कंप्यूटर पर बूटलोडर यहीं से सिस्टम शुरू करता है।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; पर माउंट होने वाले पार्टिशन को एन्क्रिप्ट नहीं किया जा सकता, क्योंकि बूटलोडर किसी भी पार्टिशन का लॉक खुलने से पहले इसे पढ़ता है।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; पर माउंट होने वाले पार्टिशन को FAT32 (या FAT16) में फ़ॉर्मैट करना ज़रूरी है।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; पर माउंट होने वाला पार्टिशन कम से कम %1 MiB का होना चाहिए।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; पर माउंट होने वाला पार्टिशन LVM लॉजिकल वॉल्यूम नहीं हो सकता। सामान्य पार्टिशन इस्तेमाल करें।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; पर माउंट होने वाला पार्टिशन सॉफ़्टवेयर RAID पर नहीं हो सकता। सामान्य पार्टिशन इस्तेमाल करें।</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; वाले डिस्क &lt;strong&gt;%1&lt;/strong&gt; पर GPT पार्टिशन टेबल है, इसलिए बूटलोडर को उस पर BIOS बूट पार्टिशन भी चाहिए। उस डिस्क पर एक छोटा, बिना फ़ॉर्मैट किया हुआ पार्टिशन (कम से कम 1 MiB) बनाएँ और &lt;strong&gt;%2&lt;/strong&gt; फ़्लैग सेट करें।</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>नया पार्टिशन</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>बूटलोडर &lt;strong&gt;%1&lt;/strong&gt; पर &lt;strong&gt;%2&lt;/strong&gt; फ़्लैग वाले पहले पार्टिशन में लिखा जाता है और &lt;strong&gt;%3&lt;/strong&gt; को ओवरराइट कर देगा। उस पार्टिशन का फ़्लैग हटाएँ, या उसे बिना फ़ॉर्मैट, बिना एन्क्रिप्शन और बिना माउंट पॉइंट वाला पार्टिशन बनाएँ।</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>सिस्टम के लिए &lt;strong&gt;/&lt;/strong&gt; पर माउंट होने वाला पार्टिशन जोड़ें।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; पर माउंट होने वाला पार्टिशन LVM लॉजिकल वॉल्यूम नहीं हो सकता। सामान्य पार्टिशन इस्तेमाल करें; उसे एन्क्रिप्ट किया जा सकता है।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; पर माउंट होने वाला पार्टिशन सॉफ़्टवेयर RAID पर नहीं हो सकता। सामान्य पार्टिशन इस्तेमाल करें; उसे एन्क्रिप्ट किया जा सकता है।</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; पर माउंट होने वाले एन्क्रिप्टेड पार्टिशन को फ़ॉर्मैट करना ज़रूरी है, लेकिन “फॉर्मेट करें” विकल्प से वह बिना एन्क्रिप्शन के रह जाएगा। / को एन्क्रिप्टेड रखने के लिए, उसे हटाएँ और &lt;strong&gt;एन्क्रिप्ट&lt;/strong&gt; विकल्प चुनकर नया पार्टिशन बनाएँ।</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; पर माउंट होने वाले पार्टिशन को फ़ॉर्मैट करना ज़रूरी है। उसे संपादित करें और “रखें” के बजाय “फॉर्मेट करें” चुनें।</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>जारी रखने के लिए, पार्टिशन लेआउट में ये बदलाव ज़रूरी हैं:</translation>
     </message>
   </context>
   <context>
@@ -3460,6 +3663,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>इंस्टॉल हेतु कोई विभाजन नहीं हैं।</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>छोटा EFI सिस्टम पार्टिशन</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; पर मौजूद EFI सिस्टम पार्टिशन, जिसे %3 साझा करेगा, केवल %2 MiB का है। %3 यहाँ अपनी बूट फ़ाइलें और स्नैपशॉट से शुरू करने के लिए उनकी प्रतियाँ रखता है; अपडेट इन्हें दोबारा लिखते हैं। इतना छोटा पार्टिशन इंस्टॉलेशन या अपडेट के दौरान भर सकता है।</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>%1 के लिए कम से कम %2 MiB का अलग EFI सिस्टम पार्टिशन बनाने के लिए, वापस जाएँ और &lt;strong&gt;मैन्युअल पार्टिशनिंग&lt;/strong&gt; चुनें।</translation>
     </message>
   </context>
   <context>
@@ -5390,6 +5608,67 @@ The vertical scrollbar is adjustable, current width set to 10.</source>
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>दान करें</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>आइए शुरू करें</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>आपका नया सिस्टम कैसे तैयार करें? अपने कंप्यूटर के इस्तेमाल के हिसाब से विकल्प चुनें। बाद में कभी भी ऐप जोड़ या हटा सकते हैं।</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>डिफ़ॉल्ट ऐप</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>पूरे डेस्कटॉप अनुभव के लिए ज़रूरी सभी चीज़ें। Linux के नए उपयोगकर्ताओं, परिवार के कंप्यूटरों या शुरू से ही पूरी तरह तैयार सिस्टम चाहने वालों के लिए उपयुक्त।</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>अपने ऐप चुनें</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>चुनिंदा लोकप्रिय Linux ऐप में से अपनी पसंद के ऐप चुनें। अगर आपको पता है कि क्या चाहिए या आप तय करना चाहते हैं कि वास्तव में क्या इंस्टॉल हो, तो यह विकल्प उपयुक्त है।</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>गेम कंसोल मोड</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>डिफ़ॉल्ट विकल्प वाले ही ऐप, लेकिन आपका कंप्यूटर गेम कंसोल की तरह सीधे Steam के gamescope मोड में शुरू होगा। आप डेस्कटॉप पर जा सकते हैं और गेमिंग मोड सेटअप में कभी भी यह विकल्प बदल सकते हैं। इस इंस्टॉलेशन विधि में कुछ अतिरिक्त मिनट लग सकते हैं।</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>केवल ऑपरेटिंग सिस्टम</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>केवल बेस सिस्टम और डेस्कटॉप के साथ एक साफ़ शुरुआत। अनुभवी उपयोगकर्ताओं के लिए जो अपना सेटअप शुरुआत से तैयार करना पसंद करते हैं।</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>शुरू करें</translation>
     </message>
   </context>
 </TS>

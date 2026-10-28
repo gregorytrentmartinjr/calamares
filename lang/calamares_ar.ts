@@ -611,6 +611,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>أتريد إلغاء عمليّة التّثبيت الحاليّة؟
 سينهى المثبّت وستفقد جميع التّغييرات.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>الإعداد الآن</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>التثبيت الآن</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>الرجوع</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>أَعِدّ</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>ثبِّت</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>التالي</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>ارجع</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>انتهى</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>إلغاء</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -650,6 +695,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 المثبت</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>إعداد %1</translation>
     </message>
   </context>
   <context>
@@ -853,6 +902,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>موقع محمل الإقلاع</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;اختر قسمًا أدناه لتقليصه، ثم اسحب الشريط السفلي لتغيير حجمه&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>يحتوي القرص &lt;strong&gt;%1&lt;/strong&gt; على قسم نظام EFI، لذا يُرجّح أن نظامه يبدأ بوضع UEFI، لكن برنامج التثبيت هذا بدأ بوضع BIOS (القديم). أعد التشغيل واختر مدخل UEFI لبرنامج التثبيت من قائمة الإقلاع. للتثبيت بوضع BIOS بدلًا من ذلك، استخدم التقسيم اليدوي لإنشاء قسم صغير غير مهيأ (1 MiB على الأقل) مع تفعيل العلم &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>يحتوي القرص &lt;strong&gt;%1&lt;/strong&gt; على جدول أقسام GPT، لذلك يحتاج محمّل الإقلاع على هذا الحاسوب إلى قسم إقلاع BIOS على ذلك القرص، لكن لا يوجد قسم صالح للاستخدام. استخدم التقسيم اليدوي لإنشاء قسم صغير غير مهيأ (1 MiB على الأقل) مع تفعيل العلم &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>يكتب محمّل الإقلاع نفسه في أول قسم يحمل العلم &lt;strong&gt;%2&lt;/strong&gt; على &lt;strong&gt;%1&lt;/strong&gt;، وسيستبدل محتوى &lt;strong&gt;%3&lt;/strong&gt;. استخدم التقسيم اليدوي لإزالة العلم من ذلك القسم.</translation>
     </message>
   </context>
   <context>
@@ -1182,6 +1250,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>جارِ تنفيذ مهام العمليات السياقية…</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>جارٍ إعداد Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>جارٍ إكمال الإعداد…</translation>
     </message>
   </context>
   <context>
@@ -1643,6 +1721,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>تعذر فك تعمية القسم %1 باستخدام عبارة السر المُعطاة.&lt;br/&gt;&lt;br/&gt; حرّر القسم مرة أخرى وأدخل عبارة السر الصحيحة أو احذف القسم وأنشئ قسمًا مُعمَّى جديدًا.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>يجب تهيئة القسم المستخدم لـ /، لكن خيار «هيّئ» سيترك هذا القسم دون تشفير. للإبقاء على تشفير /، احذف هذا القسم وأنشئ قسمًا جديدًا مع تحديد «تشفير».</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>يجب تهيئة القسم المستخدم لـ /. اختر «هيّئ» بدلًا من «ابقِ».</translation>
     </message>
   </context>
   <context>
@@ -3189,6 +3277,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1 %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3308,6 +3411,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>يحتوي جدول الأقسام على %1 بالفعل على %2 أقسام أساسية، ولا يمكن إضافة المزيد. الرجاء إزالة قسم أساسي واحد وإضافة قسم ممتد بدلاً من ذلك.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>أضف قسم نظام EFI: قسمًا بنظام FAT32 (أو FAT16) موصولًا عند &lt;strong&gt;%1&lt;/strong&gt; مع تفعيل العلم &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>لا يمكن تشفير قسم نظام EFI عند &lt;strong&gt;%1&lt;/strong&gt;، لأن البرنامج الثابت يقرؤه قبل فتح قفل أي قسم.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>يجب تهيئة قسم نظام EFI عند &lt;strong&gt;%1&lt;/strong&gt; بنظام FAT32 (أو FAT16).</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>يوجد قسم نظام EFI عند &lt;strong&gt;%1&lt;/strong&gt; على &lt;strong&gt;%2&lt;/strong&gt;، الذي لا يحتوي على جدول أقسام GPT. ضع قسم نظام EFI على قرص GPT، حيث يمكن تعليمه ليعثر عليه البرنامج الثابت.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>يجب تفعيل العلم &lt;strong&gt;%2&lt;/strong&gt; على قسم نظام EFI عند &lt;strong&gt;%1&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>أضف قسمًا منفصلًا موصولًا عند &lt;strong&gt;/boot&lt;/strong&gt;: بنظام FAT32 (أو FAT16)، دون تشفير، وبحجم %1 MiB على الأقل. على هذا الحاسوب، يبدأ محمّل الإقلاع النظام من هناك.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>لا يمكن تشفير القسم الموصول عند &lt;strong&gt;/boot&lt;/strong&gt;، لأن محمّل الإقلاع يقرؤه قبل فتح قفل أي قسم.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>يجب تهيئة القسم الموصول عند &lt;strong&gt;/boot&lt;/strong&gt; بنظام FAT32 (أو FAT16).</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>يجب أن يكون حجم القسم الموصول عند &lt;strong&gt;/boot&lt;/strong&gt; هو %1 MiB على الأقل.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>لا يمكن أن يكون القسم الموصول عند &lt;strong&gt;/boot&lt;/strong&gt; وحدة تخزين منطقية LVM. استخدم قسمًا عاديًا.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>لا يمكن أن يكون القسم الموصول عند &lt;strong&gt;/boot&lt;/strong&gt; على مصفوفة RAID برمجية. استخدم قسمًا عاديًا.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>يحتوي القرص &lt;strong&gt;%1&lt;/strong&gt; الذي يضم &lt;strong&gt;/boot&lt;/strong&gt; على جدول أقسام GPT، لذلك يحتاج محمّل الإقلاع أيضًا إلى قسم إقلاع BIOS عليه. أنشئ عليه قسمًا صغيرًا غير مهيأ (1 MiB على الأقل) مع تفعيل العلم &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>قسم جديد</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>يكتب محمّل الإقلاع نفسه في أول قسم يحمل العلم &lt;strong&gt;%2&lt;/strong&gt; على &lt;strong&gt;%1&lt;/strong&gt;، وسيستبدل محتوى &lt;strong&gt;%3&lt;/strong&gt;. أزل العلم من ذلك القسم، أو اجعله غير مهيأ وغير مشفر ودون نقطة وصل.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>أضف قسمًا للنظام موصولًا عند &lt;strong&gt;/&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>لا يمكن أن يكون القسم الموصول عند &lt;strong&gt;/&lt;/strong&gt; وحدة تخزين منطقية LVM. استخدم قسمًا عاديًا؛ وسيظل بإمكانك تشفيره.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>لا يمكن أن يكون القسم الموصول عند &lt;strong&gt;/&lt;/strong&gt; على مصفوفة RAID برمجية. استخدم قسمًا عاديًا؛ وسيظل بإمكانك تشفيره.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>يجب تهيئة القسم المشفر الموصول عند &lt;strong&gt;/&lt;/strong&gt;، لكن خيار «هيّئ» سيتركه دون تشفير. للإبقاء على تشفير /، احذفه وأنشئ قسمًا جديدًا مع تحديد &lt;strong&gt;تشفير&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>يجب تهيئة القسم الموصول عند &lt;strong&gt;/&lt;/strong&gt;. عدّله واختر «هيّئ» بدلًا من «ابقِ».</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>للمتابعة، يحتاج مخطط الأقسام إلى التغييرات التالية:</translation>
     </message>
   </context>
   <context>
@@ -3500,6 +3703,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>لا توجد أقسام للتثبيت عليها.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>قسم نظام EFI صغير</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>حجم قسم نظام EFI عند &lt;strong&gt;%1&lt;/strong&gt;، الذي سيشاركه %3، هو %2 MiB فقط. يحتفظ %3 فيه بملفات الإقلاع ونسخ للإقلاع من اللقطات، وتعيد التحديثات كتابة هذه الملفات. قد تنفد مساحة قسم بهذا الصغر أثناء التثبيت أو التحديث.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>لتخصيص قسم نظام EFI مستقل لـ %1 بحجم %2 MiB على الأقل، ارجع واختر &lt;strong&gt;التقسيم اليدوي&lt;/strong&gt;.</translation>
     </message>
   </context>
   <context>
@@ -5458,6 +5676,67 @@ ls -l /home
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>تبرع</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>لنبدأ</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>كيف تريد تجهيز نظامك الجديد؟ اختر ما يناسب استخدامك للحاسوب، ويمكنك دائمًا إضافة التطبيقات أو إزالتها لاحقًا.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>التطبيقات الافتراضية</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>كل ما تحتاجه لتجربة سطح مكتب متكاملة. مثالي لمستخدمي Linux الجدد، أو الحواسيب العائلية، أو لمن يريد نظامًا متكاملًا جاهزًا للاستخدام.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>اختر تطبيقاتك</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>اختر بنفسك من مجموعة منتقاة من تطبيقات Linux الشائعة. مناسب إذا كنت تعرف ما تريد أو تفضّل تحديد ما سيُثبَّت بدقة.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>وضع منصة الألعاب</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>نفس تطبيقات الخيار الافتراضي، لكن حاسوبك يبدأ مباشرة في وضع gamescope الخاص بـ Steam مثل منصة ألعاب. يمكنك الانتقال إلى سطح المكتب وتغيير هذا الخيار في أي وقت من إعداد وضع الألعاب. قد تستغرق طريقة التثبيت هذه بضع دقائق إضافية.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>نظام التشغيل فقط</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>بداية نظيفة تضم النظام الأساسي وسطح المكتب فقط. للمستخدمين ذوي الخبرة الذين يفضّلون إعداد بيئتهم من الصفر.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>البدء</translation>
     </message>
   </context>
 </TS>

@@ -601,6 +601,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>Apakah Anda benar-benar ingin membatalkan proses instalasi ini?
 Instalasi akan ditutup dan semua perubahan akan hilang.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>Siapkan sekarang</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>Pasang sekarang</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>Kembali</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>Penyiapan</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>Instal</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>Berikutnya</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>Kembali</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>Selesai</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>Batal</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -640,6 +685,10 @@ Instalasi akan ditutup dan semua perubahan akan hilang.</translation>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>Penginstal %1</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>Penyiapan %1</translation>
     </message>
   </context>
   <context>
@@ -843,6 +892,25 @@ Instalasi akan ditutup dan semua perubahan akan hilang.</translation>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>Lokasi bootloader:</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;Pilih partisi di bawah untuk diperkecil, lalu seret bilah bawah untuk mengubah ukurannya&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Disk &lt;strong&gt;%1&lt;/strong&gt; memiliki partisi sistem EFI, jadi sistem di dalamnya kemungkinan dimulai dalam mode UEFI, tetapi pemasang ini dimulai dalam mode BIOS (legacy). Mulai ulang lalu pilih entri UEFI pemasang di menu boot. Untuk memasang dalam mode BIOS, gunakan pemartisian manual untuk membuat partisi kecil yang belum diformat (minimal 1 MiB) dengan bendera &lt;strong&gt;%2&lt;/strong&gt; diaktifkan.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Disk &lt;strong&gt;%1&lt;/strong&gt; memiliki tabel partisi GPT, sehingga boot loader pada komputer ini memerlukan partisi boot BIOS di disk tersebut, tetapi tidak ada partisi yang dapat digunakan. Gunakan pemartisian manual untuk membuat partisi kecil yang belum diformat (minimal 1 MiB) dengan bendera &lt;strong&gt;%2&lt;/strong&gt; diaktifkan.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>Boot loader menulis dirinya ke partisi pertama dengan bendera &lt;strong&gt;%2&lt;/strong&gt; pada &lt;strong&gt;%1&lt;/strong&gt; dan akan menimpa &lt;strong&gt;%3&lt;/strong&gt;. Gunakan pemartisian manual untuk menghapus bendera pada partisi itu.</translation>
     </message>
   </context>
   <context>
@@ -1173,6 +1241,16 @@ Instalasi dapat dilanjutkan, namun beberapa fitur akan dinonfungsikan.</translat
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>Menjalankan tugas proses kontekstual…</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Menyiapkan Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>Menyelesaikan penyiapan…</translation>
     </message>
   </context>
   <context>
@@ -1634,6 +1712,16 @@ Instalasi dapat dilanjutkan, namun beberapa fitur akan dinonfungsikan.</translat
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>Partisi %1 tidak dapat didekripsi dengan frasa sandi yang diberikan.&lt;br/&gt;&lt;br/&gt;Edit partisi lagi dan berikan frasa sandi yang benar atau hapus dan buat partisi terenkripsi yang baru.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang digunakan untuk / harus diformat, tetapi opsi Format akan membuat partisi ini tidak terenkripsi. Agar / tetap terenkripsi, hapus partisi ini lalu buat partisi baru dengan opsi Enkripsi dicentang.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang digunakan untuk / harus diformat. Pilih Format, bukan Pertahankan.</translation>
     </message>
   </context>
   <context>
@@ -3135,6 +3223,21 @@ Instalasi dapat dilanjutkan, namun beberapa fitur akan dinonfungsikan.</translat
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3254,6 +3357,106 @@ Instalasi dapat dilanjutkan, namun beberapa fitur akan dinonfungsikan.</translat
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>Partisi tabel pada %1 sudah memiliki %2 partisi primer, dan tidak ada lagi yang bisa ditambahkan. Silakan hapus salah satu partisi primer dan tambahkan sebuah partisi extended, sebagai gantinya.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Tambahkan partisi sistem EFI: partisi FAT32 (atau FAT16) yang dikaitkan ke &lt;strong&gt;%1&lt;/strong&gt; dengan bendera &lt;strong&gt;%2&lt;/strong&gt; diaktifkan.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>Partisi sistem EFI di &lt;strong&gt;%1&lt;/strong&gt; tidak boleh dienkripsi karena firmware membacanya sebelum partisi apa pun dibuka kuncinya.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>Partisi sistem EFI di &lt;strong&gt;%1&lt;/strong&gt; harus diformat sebagai FAT32 (atau FAT16).</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>Partisi sistem EFI di &lt;strong&gt;%1&lt;/strong&gt; berada pada &lt;strong&gt;%2&lt;/strong&gt;, yang tidak memiliki tabel partisi GPT. Letakkan partisi sistem EFI di disk GPT agar dapat ditandai sehingga firmware bisa menemukannya.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Partisi sistem EFI di &lt;strong&gt;%1&lt;/strong&gt; harus mengaktifkan bendera &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>Tambahkan partisi terpisah yang dikaitkan ke &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (atau FAT16), tidak terenkripsi, dan minimal %1 MiB. Pada komputer ini, boot loader memulai sistem dari sana.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/boot&lt;/strong&gt; tidak boleh dienkripsi karena boot loader membacanya sebelum partisi apa pun dibuka kuncinya.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/boot&lt;/strong&gt; harus diformat sebagai FAT32 (atau FAT16).</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/boot&lt;/strong&gt; harus berukuran minimal %1 MiB.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/boot&lt;/strong&gt; tidak boleh berupa volume logis LVM. Gunakan partisi biasa.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/boot&lt;/strong&gt; tidak boleh berada di RAID perangkat lunak. Gunakan partisi biasa.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Disk &lt;strong&gt;%1&lt;/strong&gt; yang menampung &lt;strong&gt;/boot&lt;/strong&gt; memiliki tabel partisi GPT, sehingga boot loader juga memerlukan partisi boot BIOS di sana. Buat partisi kecil yang belum diformat (minimal 1 MiB) di disk itu dengan bendera &lt;strong&gt;%2&lt;/strong&gt; diaktifkan.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>Partisi Baru</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>Boot loader menulis dirinya ke partisi pertama dengan bendera &lt;strong&gt;%2&lt;/strong&gt; pada &lt;strong&gt;%1&lt;/strong&gt; dan akan menimpa &lt;strong&gt;%3&lt;/strong&gt;. Hapus bendera pada partisi itu, atau jadikan partisi tersebut tidak diformat, tidak terenkripsi, dan tanpa titik kait.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>Tambahkan partisi yang dikaitkan ke &lt;strong&gt;/&lt;/strong&gt; untuk sistem.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/&lt;/strong&gt; tidak boleh berupa volume logis LVM. Gunakan partisi biasa; partisi itu tetap dapat dienkripsi.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/&lt;/strong&gt; tidak boleh berada di RAID perangkat lunak. Gunakan partisi biasa; partisi itu tetap dapat dienkripsi.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>Partisi terenkripsi yang dikaitkan ke &lt;strong&gt;/&lt;/strong&gt; harus diformat, tetapi opsi Format akan membuatnya tidak terenkripsi. Agar / tetap terenkripsi, hapus partisi itu lalu buat partisi baru dengan opsi &lt;strong&gt;Enkripsi&lt;/strong&gt; dicentang.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>Partisi yang dikaitkan ke &lt;strong&gt;/&lt;/strong&gt; harus diformat. Sunting partisi itu dan pilih Format, bukan Pertahankan.</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>Untuk melanjutkan, tata letak partisi memerlukan perubahan berikut:</translation>
     </message>
   </context>
   <context>
@@ -3446,6 +3649,21 @@ Instalasi dapat dilanjutkan, namun beberapa fitur akan dinonfungsikan.</translat
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>Tidak ada partisi untuk menginstal.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>Partisi sistem EFI kecil</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>Partisi sistem EFI di &lt;strong&gt;%1&lt;/strong&gt;, yang akan digunakan bersama oleh %3, hanya berukuran %2 MiB. %3 menyimpan berkas boot dan salinan untuk memulai dari snapshot di sana; pembaruan menulis ulang berkas tersebut. Partisi sekecil ini dapat kehabisan ruang saat pemasangan atau pembaruan.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>Agar %1 memiliki partisi sistem EFI sendiri yang berukuran minimal %2 MiB, kembali lalu pilih &lt;strong&gt;Pemartisian manual&lt;/strong&gt;.</translation>
     </message>
   </context>
   <context>
@@ -5404,6 +5622,67 @@ Bilah gulir vertikal dapat disesuaikan, lebar saat ini diatur ke 10.</translatio
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>Donasi</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>Mari mulai</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>Bagaimana sistem baru Anda perlu disiapkan? Pilih opsi yang sesuai dengan penggunaan komputer Anda. Aplikasi selalu dapat ditambahkan atau dihapus nanti.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>Aplikasi bawaan</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>Semua yang diperlukan untuk pengalaman desktop yang lengkap. Ideal untuk pengguna Linux baru, komputer keluarga, atau siapa pun yang ingin sistem lengkap sejak awal.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>Pilih aplikasi Anda</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>Pilih sendiri dari kumpulan aplikasi Linux populer. Cocok jika Anda tahu apa yang diinginkan atau ingin menentukan persis apa yang dipasang.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>Mode konsol</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>Aplikasi yang sama dengan opsi bawaan, tetapi komputer langsung masuk ke mode gamescope Steam seperti konsol gim. Anda dapat beralih ke desktop dan mengubah pilihan ini kapan saja di Penyiapan Mode Gim. Metode pemasangan ini mungkin membutuhkan beberapa menit tambahan.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>Hanya sistem operasi</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>Mulai dari sistem bersih yang hanya berisi sistem dasar dan desktop. Untuk pengguna berpengalaman yang ingin menyusun penyiapan sendiri dari awal.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>Mulai</translation>
     </message>
   </context>
 </TS>

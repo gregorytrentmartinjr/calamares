@@ -601,6 +601,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>您真的想要取消目前的安裝程序嗎？
 安裝程式將會退出且所有變動將會遺失。</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>立即設定</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>立即安裝</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>返回</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>安裝</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>安裝</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>下一步</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>返回</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>完成</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>取消</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -640,6 +685,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 安裝程式</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>%1 設定</translation>
     </message>
   </context>
   <context>
@@ -843,6 +892,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>開機載入程式位置：</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;在下方選取要縮小的分割區，再拖曳底部的長條來調整大小&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>磁碟 &lt;strong&gt;%1&lt;/strong&gt; 有 EFI 系統分割區，因此其中的系統很可能以 UEFI 模式啟動，但本安裝程式是以 BIOS（傳統）模式啟動。請重新啟動，並在開機選單中選取安裝程式的 UEFI 項目。若要改以 BIOS 模式安裝，請使用手動分割建立一個未格式化的小型分割區（至少 1 MiB），並設定 &lt;strong&gt;%2&lt;/strong&gt; 旗標。</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>磁碟 &lt;strong&gt;%1&lt;/strong&gt; 使用 GPT 分割表，因此這台電腦的開機載入程式需要該磁碟上有 BIOS 開機分割區，但目前沒有可用的分割區。請使用手動分割建立一個未格式化的小型分割區（至少 1 MiB），並設定 &lt;strong&gt;%2&lt;/strong&gt; 旗標。</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>開機載入程式會寫入 &lt;strong&gt;%1&lt;/strong&gt; 上第一個具有 &lt;strong&gt;%2&lt;/strong&gt; 旗標的分割區，並覆寫 &lt;strong&gt;%3&lt;/strong&gt;。請使用手動分割清除該分割區上的旗標。</translation>
     </message>
   </context>
   <context>
@@ -1172,6 +1240,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>正在執行情境流程任務……</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>正在設定 Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>正在完成設定…</translation>
     </message>
   </context>
   <context>
@@ -1633,6 +1711,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>分割區 %1 無法使用給予的密碼解密。&lt;br/&gt;&lt;br/&gt;再次編輯分割區並給予正確的密碼或刪除並建立新的加密分割區。</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>用於 / 的分割區必須格式化，但選擇「格式化」會讓這個分割區不再加密。若要讓 / 保持加密，請刪除這個分割區，再建立新分割區並勾選「加密」。</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>用於 / 的分割區必須格式化。請選擇「格式化」，而非「保留」。</translation>
     </message>
   </context>
   <context>
@@ -3138,6 +3226,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3257,6 +3360,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>在 %1 上的分割表已有 %2 個主要分割區，無法再新增。請移除一個主要分割區並新增一個延伸分割區。</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>請新增 EFI 系統分割區：一個掛載於 &lt;strong&gt;%1&lt;/strong&gt; 的 FAT32（或 FAT16）分割區，並設定 &lt;strong&gt;%2&lt;/strong&gt; 旗標。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;%1&lt;/strong&gt; 的 EFI 系統分割區不能加密，因為韌體會在解鎖任何分割區之前讀取它。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;%1&lt;/strong&gt; 的 EFI 系統分割區必須格式化為 FAT32（或 FAT16）。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;%1&lt;/strong&gt; 的 EFI 系統分割區位於 &lt;strong&gt;%2&lt;/strong&gt; 上，而該磁碟沒有 GPT 分割表。請將 EFI 系統分割區放在 GPT 磁碟上，以便設定旗標供韌體辨識。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;%1&lt;/strong&gt; 的 EFI 系統分割區必須設定 &lt;strong&gt;%2&lt;/strong&gt; 旗標。</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>請新增獨立的分割區，掛載於 &lt;strong&gt;/boot&lt;/strong&gt;：使用 FAT32（或 FAT16）、未加密，且至少 %1 MiB。這台電腦的開機載入程式會從該處啟動系統。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/boot&lt;/strong&gt; 的分割區不能加密，因為開機載入程式會在解鎖任何分割區之前讀取它。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/boot&lt;/strong&gt; 的分割區必須格式化為 FAT32（或 FAT16）。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/boot&lt;/strong&gt; 的分割區必須至少 %1 MiB。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/boot&lt;/strong&gt; 的分割區不能是 LVM 邏輯磁碟區。請使用一般分割區。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/boot&lt;/strong&gt; 的分割區不能位於軟體 RAID 上。請使用一般分割區。</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>包含 &lt;strong&gt;/boot&lt;/strong&gt; 的磁碟 &lt;strong&gt;%1&lt;/strong&gt; 使用 GPT 分割表，因此開機載入程式也需要該磁碟上有 BIOS 開機分割區。請在該磁碟上建立一個未格式化的小型分割區（至少 1 MiB），並設定 &lt;strong&gt;%2&lt;/strong&gt; 旗標。</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>新分割區</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>開機載入程式會寫入 &lt;strong&gt;%1&lt;/strong&gt; 上第一個具有 &lt;strong&gt;%2&lt;/strong&gt; 旗標的分割區，並覆寫 &lt;strong&gt;%3&lt;/strong&gt;。請清除該分割區上的旗標，或將它設為未格式化、未加密且沒有掛載點的分割區。</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>請為系統新增掛載於 &lt;strong&gt;/&lt;/strong&gt; 的分割區。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/&lt;/strong&gt; 的分割區不能是 LVM 邏輯磁碟區。請使用一般分割區，仍可將它加密。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/&lt;/strong&gt; 的分割區不能位於軟體 RAID 上。請使用一般分割區，仍可將它加密。</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/&lt;/strong&gt; 的加密分割區必須格式化，但選擇「格式化」會讓它不再加密。若要讓 / 保持加密，請刪除它，再建立新分割區並勾選&lt;strong&gt;加密&lt;/strong&gt;。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>掛載於 &lt;strong&gt;/&lt;/strong&gt; 的分割區必須格式化。請編輯它並選擇「格式化」，而非「保留」。</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>若要繼續，請對分割配置進行以下變更：</translation>
     </message>
   </context>
   <context>
@@ -3449,6 +3652,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>沒有可用於安裝的分割區。</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>EFI 系統分割區過小</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>%3 將共用掛載於 &lt;strong&gt;%1&lt;/strong&gt; 的 EFI 系統分割區，但它只有 %2 MiB。%3 會在其中存放開機檔案及用於從快照啟動的副本，更新時會重寫這些檔案。這麼小的分割區可能在安裝或更新期間用盡空間。</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>若要為 %1 建立專用且至少 %2 MiB 的 EFI 系統分割區，請返回並選擇&lt;strong&gt;手動分割&lt;/strong&gt;。</translation>
     </message>
   </context>
   <context>
@@ -5407,6 +5625,67 @@ ls -l /home
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>捐助</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>開始設定</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>您想如何準備新系統？請選擇適合您使用電腦習慣的選項，之後隨時都能新增或移除應用程式。</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>預設應用程式</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>提供完整桌面體驗所需的一切。適合 Linux 新手、家庭電腦，或想要立即使用完整系統的使用者。</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>自選應用程式</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>從精選的熱門 Linux 應用程式中自行挑選。適合清楚自己需求，或偏好決定確切安裝內容的使用者。</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>遊戲主機模式</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>安裝與預設選項相同的應用程式，但電腦會像遊戲主機一樣，直接進入 Steam 的 gamescope 模式。您可以切換到桌面，也能隨時在「遊戲模式設定」中變更此選項。這種安裝方式可能多花幾分鐘。</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>僅作業系統</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>僅安裝基礎系統與桌面，從簡潔的環境開始。適合偏好從頭打造個人設定的進階使用者。</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>開始使用</translation>
     </message>
   </context>
 </TS>

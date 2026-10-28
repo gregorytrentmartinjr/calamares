@@ -601,6 +601,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>本当に現在の作業を中止しますか？
 すべての変更が取り消されます。</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>今すぐ設定</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>今すぐインストール</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>前に戻る</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>セットアップ</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>インストール</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>次へ</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>戻る</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>完了</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>キャンセル</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -640,6 +685,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 インストーラー</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>%1 のセットアップ</translation>
     </message>
   </context>
   <context>
@@ -843,6 +892,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>ブートローダーの場所:</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;縮小するパーティションを下から選び、下部のバーをドラッグしてサイズを変更してください&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>ディスク &lt;strong&gt;%1&lt;/strong&gt; には EFI システムパーティションがあるため、そのシステムは UEFI モードで起動すると考えられますが、このインストーラーは BIOS（レガシー）モードで起動しています。再起動して、起動メニューでインストーラーの UEFI 項目を選んでください。BIOS モードでインストールする場合は、手動パーティション設定で小さな未フォーマットのパーティション（1 MiB 以上）を作成し、&lt;strong&gt;%2&lt;/strong&gt; フラグを設定してください。</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>ディスク &lt;strong&gt;%1&lt;/strong&gt; は GPT パーティションテーブルを使用しているため、このコンピューターのブートローダーには、このディスク上の BIOS ブートパーティションが必要ですが、使用できるものがありません。手動パーティション設定で小さな未フォーマットのパーティション（1 MiB 以上）を作成し、&lt;strong&gt;%2&lt;/strong&gt; フラグを設定してください。</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>ブートローダーは &lt;strong&gt;%1&lt;/strong&gt; 上の &lt;strong&gt;%2&lt;/strong&gt; フラグが付いた最初のパーティションに書き込まれるため、&lt;strong&gt;%3&lt;/strong&gt; を上書きしてしまいます。手動パーティション設定で、そのパーティションのフラグを解除してください。</translation>
     </message>
   </context>
   <context>
@@ -1172,6 +1240,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>コンテキストプロセスのジョブを実行中…</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Steam Big Picture を設定しています…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>セットアップを完了しています…</translation>
     </message>
   </context>
   <context>
@@ -1633,6 +1711,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>指定したパスフレーズでパーティション %1 を復号化できませんでした。&lt;br/&gt;&lt;br/&gt;パーティションを再度編集して正しいパスフレーズを指定するか、削除して新しい暗号化パーティションを作成してください。</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>/ に使用するパーティションはフォーマットが必要ですが、「フォーマット」を選ぶと、このパーティションは暗号化されなくなります。/ の暗号化を維持するには、このパーティションを削除し、「暗号化」を選択して新しいパーティションを作成してください。</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>/ に使用するパーティションはフォーマットが必要です。「保持」ではなく「フォーマット」を選んでください。</translation>
     </message>
   </context>
   <context>
@@ -3140,6 +3228,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3259,6 +3362,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>%1 のパーティションテーブルにはすでに %2 個のプライマリパーティションがあり、これ以上追加できません。代わりに1つのプライマリパーティションを削除し、拡張パーティションを追加してください。</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>EFI システムパーティションを追加してください。&lt;strong&gt;%1&lt;/strong&gt; にマウントした FAT32（または FAT16）パーティションに、&lt;strong&gt;%2&lt;/strong&gt; フラグを設定します。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; の EFI システムパーティションは暗号化できません。ファームウェアが、パーティションのロック解除よりも先に読み取るためです。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; の EFI システムパーティションは FAT32（または FAT16）でフォーマットする必要があります。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; の EFI システムパーティションは、GPT パーティションテーブルがない &lt;strong&gt;%2&lt;/strong&gt; 上にあります。EFI システムパーティションを GPT ディスク上に配置し、ファームウェアが見つけられるようにフラグを設定してください。</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;%1&lt;/strong&gt; の EFI システムパーティションには &lt;strong&gt;%2&lt;/strong&gt; フラグが必要です。</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; にマウントする独立したパーティションを追加してください。FAT32（または FAT16）で、暗号化せず、サイズは %1 MiB 以上にします。このコンピューターでは、ブートローダーがそこからシステムを起動します。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; にマウントするパーティションは暗号化できません。ブートローダーが、パーティションのロック解除よりも先に読み取るためです。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; にマウントするパーティションは FAT32（または FAT16）でフォーマットする必要があります。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; にマウントするパーティションのサイズは %1 MiB 以上にする必要があります。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; にマウントするパーティションには LVM 論理ボリュームを使用できません。通常のパーティションを使用してください。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; にマウントするパーティションをソフトウェア RAID 上に配置することはできません。通常のパーティションを使用してください。</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/boot&lt;/strong&gt; があるディスク &lt;strong&gt;%1&lt;/strong&gt; は GPT パーティションテーブルを使用しているため、ブートローダーには、このディスク上の BIOS ブートパーティションも必要です。小さな未フォーマットのパーティション（1 MiB 以上）を作成し、&lt;strong&gt;%2&lt;/strong&gt; フラグを設定してください。</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>新しいパーティション</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>ブートローダーは &lt;strong&gt;%1&lt;/strong&gt; 上の &lt;strong&gt;%2&lt;/strong&gt; フラグが付いた最初のパーティションに書き込まれるため、&lt;strong&gt;%3&lt;/strong&gt; を上書きしてしまいます。そのパーティションのフラグを解除するか、未フォーマット、非暗号化でマウントポイントのないパーティションにしてください。</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>システム用に &lt;strong&gt;/&lt;/strong&gt; にマウントするパーティションを追加してください。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; にマウントするパーティションには LVM 論理ボリュームを使用できません。通常のパーティションを使用してください。暗号化は可能です。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; にマウントするパーティションをソフトウェア RAID 上に配置することはできません。通常のパーティションを使用してください。暗号化は可能です。</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; にマウントする暗号化パーティションはフォーマットが必要ですが、「フォーマット」を選ぶと暗号化されなくなります。/ の暗号化を維持するには、そのパーティションを削除し、&lt;strong&gt;暗号化&lt;/strong&gt;を選択して新しいパーティションを作成してください。</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>&lt;strong&gt;/&lt;/strong&gt; にマウントするパーティションはフォーマットが必要です。編集して、「保持」ではなく「フォーマット」を選んでください。</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>続行するには、パーティション構成に次の変更が必要です：</translation>
     </message>
   </context>
   <context>
@@ -3451,6 +3654,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>インストールするパーティションがありません。</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>小さい EFI システムパーティション</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>%3 が共用する &lt;strong&gt;%1&lt;/strong&gt; の EFI システムパーティションは、わずか %2 MiB しかありません。%3 はそこに起動ファイルとスナップショットから起動するためのコピーを保存し、更新時にそれらを書き換えます。このように小さいパーティションは、インストールや更新中に空き容量が不足する場合があります。</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>%1 に専用の EFI システムパーティション（%2 MiB 以上）を用意するには、前に戻って&lt;strong&gt;手動パーティション設定&lt;/strong&gt;を選んでください。</translation>
     </message>
   </context>
   <context>
@@ -5409,6 +5627,67 @@ ls -l /home
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>寄付</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>はじめましょう</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>新しいシステムをどのように準備しますか？コンピューターの使い方に合った項目を選んでください。アプリは後からいつでも追加・削除できます。</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>標準のアプリ</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>充実したデスクトップ環境に必要なものをすべて用意します。Linux を初めて使う方、家族共用のコンピューター、すぐに使えるシステムをお求めの方に適しています。</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>アプリを選択</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>厳選された人気の Linux アプリから選択します。必要なものが決まっている方や、インストールするものを細かく選びたい方に適しています。</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>ゲーム機モード</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>標準の選択肢と同じアプリをインストールしますが、コンピューターはゲーム機のように Steam の gamescope モードで直接起動します。デスクトップに切り替えることができ、この選択は「ゲームモードのセットアップ」でいつでも変更できます。このインストール方法は、数分長くかかる場合があります。</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>OS のみ</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>基本システムとデスクトップだけのシンプルな環境から始めます。自分の環境を一から構築したい経験豊富な方に適しています。</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>はじめに</translation>
     </message>
   </context>
 </TS>

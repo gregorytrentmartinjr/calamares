@@ -604,6 +604,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>Si vuole davvero annullare l'installazione in corso?
 Il programma d'installazione sarà terminato e tutte le modifiche andranno perse.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>Configura ora</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>Installa ora</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>Torna indietro</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>Configurazione</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>Installa</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>Avanti</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>Indietro</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>Fatto</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>Annulla</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -643,6 +688,10 @@ Il programma d'installazione sarà terminato e tutte le modifiche andranno perse
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>%1 Programma di installazione</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>Configurazione di %1</translation>
     </message>
   </context>
   <context>
@@ -846,6 +895,25 @@ Il programma d'installazione sarà terminato e tutte le modifiche andranno perse
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>Posizione del bootloader:</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;Seleziona qui sotto una partizione da ridurre, poi trascina la barra inferiore per ridimensionarla&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Il disco &lt;strong&gt;%1&lt;/strong&gt; contiene una partizione di sistema EFI, quindi il sistema probabilmente si avvia in modalità UEFI, ma questo programma di installazione è stato avviato in modalità BIOS (legacy). Riavvia e scegli la voce UEFI del programma nel menu di avvio. Per installare in modalità BIOS, usa il partizionamento manuale per creare una piccola partizione non formattata (almeno 1 MiB) con il flag &lt;strong&gt;%2&lt;/strong&gt; attivo.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Il disco &lt;strong&gt;%1&lt;/strong&gt; ha una tabella delle partizioni GPT, quindi su questo computer il boot loader richiede una partizione di avvio BIOS su quel disco, ma non ne trova una adatta. Usa il partizionamento manuale per creare una piccola partizione non formattata (almeno 1 MiB) con il flag &lt;strong&gt;%2&lt;/strong&gt; attivo.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>Il boot loader si scrive nella prima partizione con il flag &lt;strong&gt;%2&lt;/strong&gt; su &lt;strong&gt;%1&lt;/strong&gt; e sovrascriverebbe &lt;strong&gt;%3&lt;/strong&gt;. Usa il partizionamento manuale per rimuovere il flag da quella partizione.</translation>
     </message>
   </context>
   <context>
@@ -1175,6 +1243,16 @@ Il programma d'installazione sarà terminato e tutte le modifiche andranno perse
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>Esecuzione del lavoro dei processi contestuali...</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Configurazione di Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>Completamento della configurazione…</translation>
     </message>
   </context>
   <context>
@@ -1637,6 +1715,16 @@ Passphrase per la partizione esistente</translation>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>La partizione %1 non può essere decriptata con la passphrase data.&lt;br/&gt;&lt;br/&gt;Modifica di nuovo la partizione e dai la passphrase corretta o cancella e crea una nuova partizione cifrata.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>Una partizione usata per / deve essere formattata, ma l’opzione Formattare lascerebbe questa partizione non cifrata. Per mantenere / cifrata, elimina questa partizione e creane una nuova selezionando Criptare.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>Una partizione usata per / deve essere formattata. Scegli Formattare invece di Mantenere.</translation>
     </message>
   </context>
   <context>
@@ -3156,6 +3244,21 @@ Passphrase per la partizione esistente</translation>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1 %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3275,6 +3378,106 @@ Passphrase per la partizione esistente</translation>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>La tabella delle partizioni su %1 contiene già %2 partizioni primarie, non se ne possono aggiungere altre. Rimuovere una partizione primaria e aggiungere una partizione estesa invece.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Aggiungi una partizione di sistema EFI: una partizione FAT32 (o FAT16) montata su &lt;strong&gt;%1&lt;/strong&gt; con il flag &lt;strong&gt;%2&lt;/strong&gt; attivo.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>La partizione di sistema EFI su &lt;strong&gt;%1&lt;/strong&gt; non può essere cifrata, perché il firmware la legge prima che venga sbloccata qualsiasi partizione.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>La partizione di sistema EFI su &lt;strong&gt;%1&lt;/strong&gt; deve essere formattata in FAT32 (o FAT16).</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>La partizione di sistema EFI su &lt;strong&gt;%1&lt;/strong&gt; si trova su &lt;strong&gt;%2&lt;/strong&gt;, che non ha una tabella delle partizioni GPT. Posiziona la partizione di sistema EFI su un disco GPT, dove può essere contrassegnata affinché il firmware la trovi.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>La partizione di sistema EFI su &lt;strong&gt;%1&lt;/strong&gt; deve avere il flag &lt;strong&gt;%2&lt;/strong&gt; attivo.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>Aggiungi una partizione separata montata su &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (o FAT16), non cifrata e di almeno %1 MiB. Su questo computer il boot loader avvia il sistema da lì.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/boot&lt;/strong&gt; non può essere cifrata, perché il boot loader la legge prima che venga sbloccata qualsiasi partizione.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/boot&lt;/strong&gt; deve essere formattata in FAT32 (o FAT16).</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/boot&lt;/strong&gt; deve essere di almeno %1 MiB.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/boot&lt;/strong&gt; non può essere un volume logico LVM. Usa una partizione normale.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/boot&lt;/strong&gt; non può trovarsi su un RAID software. Usa una partizione normale.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Il disco &lt;strong&gt;%1&lt;/strong&gt; che contiene &lt;strong&gt;/boot&lt;/strong&gt; ha una tabella delle partizioni GPT, quindi il boot loader richiede anche una partizione di avvio BIOS su quel disco. Crea su quel disco una piccola partizione non formattata (almeno 1 MiB) con il flag &lt;strong&gt;%2&lt;/strong&gt; attivo.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>Nuova partizione</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>Il boot loader si scrive nella prima partizione con il flag &lt;strong&gt;%2&lt;/strong&gt; su &lt;strong&gt;%1&lt;/strong&gt; e sovrascriverebbe &lt;strong&gt;%3&lt;/strong&gt;. Rimuovi il flag da quella partizione oppure rendila non formattata, non cifrata e senza punto di montaggio.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>Aggiungi una partizione montata su &lt;strong&gt;/&lt;/strong&gt; per il sistema.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/&lt;/strong&gt; non può essere un volume logico LVM. Usa una partizione normale; può comunque essere cifrata.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/&lt;/strong&gt; non può trovarsi su un RAID software. Usa una partizione normale; può comunque essere cifrata.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>La partizione cifrata montata su &lt;strong&gt;/&lt;/strong&gt; deve essere formattata, ma l’opzione Formattare la lascerebbe non cifrata. Per mantenere / cifrata, eliminala e crea una nuova partizione selezionando &lt;strong&gt;Criptare&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>La partizione montata su &lt;strong&gt;/&lt;/strong&gt; deve essere formattata. Modificala e scegli Formattare invece di Mantenere.</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>Per continuare, il partizionamento richiede queste modifiche:</translation>
     </message>
   </context>
   <context>
@@ -3467,6 +3670,21 @@ Passphrase per la partizione esistente</translation>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>Non ci sono partizioni su cui installare.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>Partizione di sistema EFI piccola</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>La partizione di sistema EFI su &lt;strong&gt;%1&lt;/strong&gt;, che verrebbe condivisa da %3, è di soli %2 MiB. %3 vi conserva i file di avvio e le copie per avviare dalle istantanee; gli aggiornamenti li riscrivono. Una partizione così piccola può esaurire lo spazio durante l’installazione o un aggiornamento.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>Per assegnare a %1 una propria partizione di sistema EFI di almeno %2 MiB, torna indietro e scegli &lt;strong&gt;Partizionamento manuale&lt;/strong&gt;.</translation>
     </message>
   </context>
   <context>
@@ -5426,6 +5644,67 @@ La barra di scorrimento verticale è regolabile, la larghezza attuale è imposta
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>Donazioni</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>Iniziamo</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>Come vuoi preparare il nuovo sistema? Scegli l’opzione più adatta al tuo uso del computer: potrai sempre aggiungere o rimuovere applicazioni in seguito.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>Applicazioni predefinite</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>Tutto il necessario per un desktop completo. Ideale per chi inizia con Linux, per i computer di famiglia o per chi desidera un sistema completo fin da subito.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>Scegli le applicazioni</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>Scegli da una raccolta di applicazioni Linux diffuse. Ideale se sai cosa vuoi o preferisci decidere esattamente cosa installare.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>Modalità console</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>Le stesse applicazioni dell’opzione predefinita, ma il computer si avvia direttamente nella modalità gamescope di Steam, come una console di gioco. Puoi passare al desktop e modificare questa scelta in qualsiasi momento nella configurazione della modalità gioco. Questo metodo di installazione può richiedere qualche minuto in più.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>Solo sistema operativo</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>Un punto di partenza essenziale, con solo il sistema di base e il desktop. Per utenti esperti che preferiscono creare la propria configurazione da zero.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>Primi passi</translation>
     </message>
   </context>
 </TS>

@@ -607,6 +607,51 @@ The installer will quit and all changes will be lost.</source>
       <translation>Чи ви насправді бажаєте скасувати процес встановлення?
 Роботу засобу встановлення буде завершено, і всі зміни буде втрачено.</translation>
     </message>
+    <message>
+      <source>Set Up Now</source>
+      <comment>@button</comment>
+      <translation>Налаштувати зараз</translation>
+    </message>
+    <message>
+      <source>Install Now</source>
+      <comment>@button</comment>
+      <translation>Встановити зараз</translation>
+    </message>
+    <message>
+      <source>Go Back</source>
+      <comment>@button</comment>
+      <translation>Повернутися</translation>
+    </message>
+    <message>
+      <source>Set Up</source>
+      <comment>@button</comment>
+      <translation>Налаштувати</translation>
+    </message>
+    <message>
+      <source>Install</source>
+      <comment>@button</comment>
+      <translation>Встановити</translation>
+    </message>
+    <message>
+      <source>Next</source>
+      <comment>@button</comment>
+      <translation>Далі</translation>
+    </message>
+    <message>
+      <source>Back</source>
+      <comment>@button</comment>
+      <translation>Назад</translation>
+    </message>
+    <message>
+      <source>Done</source>
+      <comment>@button</comment>
+      <translation>Готово</translation>
+    </message>
+    <message>
+      <source>Cancel</source>
+      <comment>@button</comment>
+      <translation>Скасувати</translation>
+    </message>
   </context>
   <context>
     <name>CalamaresPython::Helper</name>
@@ -646,6 +691,10 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/calamares/CalamaresWindow.cpp" line="406"/>
       <source>%1 Installer</source>
       <translation>Засіб встановлення %1</translation>
+    </message>
+    <message>
+      <source>%1 Setup</source>
+      <translation>Налаштування %1</translation>
     </message>
   </context>
   <context>
@@ -849,6 +898,25 @@ The installer will quit and all changes will be lost.</source>
       <source>Bootloader location:</source>
       <comment>@label</comment>
       <translation>Розташування завантажувача:</translation>
+    </message>
+    <message>
+      <source>&lt;strong&gt;Select a partition below to shrink, then drag the bottom bar to resize&lt;/strong&gt;</source>
+      <translation>&lt;strong&gt;Виберіть нижче розділ для зменшення, потім перетягніть нижню смугу, щоб змінити його розмір&lt;/strong&gt;</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has an EFI system partition, so the system on it most likely starts in UEFI mode, but this installer was started in BIOS (legacy) mode. Restart and choose the installer's UEFI entry in the boot menu. To install in BIOS mode instead, use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Диск &lt;strong&gt;%1&lt;/strong&gt; має системний розділ EFI, тому система на ньому, найімовірніше, запускається в режимі UEFI, але цей встановлювач запущено в режимі BIOS (застарілому). Перезавантажтеся й виберіть пункт UEFI встановлювача в меню завантаження. Щоб встановити в режимі BIOS, під час ручного розподілу створіть невеликий неформатований розділ (щонайменше 1 MiB) із прапорцем &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; has a GPT partition table, so on this computer the boot loader needs a BIOS boot partition there, and the disk has none it can use. Use manual partitioning to create a small unformatted partition (at least 1 MiB) with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Диск &lt;strong&gt;%1&lt;/strong&gt; має таблицю розділів GPT, тому на цьому комп’ютері завантажувачу потрібен розділ завантаження BIOS на цьому диску, але придатного розділу немає. Під час ручного розподілу створіть невеликий неформатований розділ (щонайменше 1 MiB) із прапорцем &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Use manual partitioning to clear the flag on that partition.</source>
+      <comment>@info</comment>
+      <translation>Завантажувач записується в перший розділ із прапорцем &lt;strong&gt;%2&lt;/strong&gt; на &lt;strong&gt;%1&lt;/strong&gt; і перезаписав би &lt;strong&gt;%3&lt;/strong&gt;. Під час ручного розподілу зніміть цей прапорець із розділу.</translation>
     </message>
   </context>
   <context>
@@ -1178,6 +1246,16 @@ The installer will quit and all changes will be lost.</source>
       <source>Performing contextual processes' job…</source>
       <comment>@status</comment>
       <translation>Виконуємо завдання контекстуальних процесів…</translation>
+    </message>
+    <message>
+      <source>Setting up Steam Big Picture…</source>
+      <comment>@status</comment>
+      <translation>Налаштування Steam Big Picture…</translation>
+    </message>
+    <message>
+      <source>Finishing setup…</source>
+      <comment>@status</comment>
+      <translation>Завершення налаштування…</translation>
     </message>
   </context>
   <context>
@@ -1639,6 +1717,16 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/EditExistingPartitionDialog.cpp" line="281"/>
       <source>Partition %1 could not be decrypted with the given passphrase.&lt;br/&gt;&lt;br/&gt;Edit the partition again and give the correct passphrase or delete and create a new encrypted partition.</source>
       <translation>Розділ %1 не вдалося розшифрувати з використанням наданого пароля.&lt;br/&gt;&lt;br/&gt;Виконайте редагування розділів ще раз і вкажіть правильний пароль або вилучіть розділ і створіть новий шифрований розділ.</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted, and Format would leave this one unencrypted. To keep / encrypted, delete this partition and create a new one with Encrypt checked.</source>
+      <comment>@info</comment>
+      <translation>Розділ для / потрібно відформатувати, але варіант «Форматувати» залишить цей розділ незашифрованим. Щоб зберегти шифрування /, видаліть цей розділ і створіть новий, увімкнувши «Зашифрувати».</translation>
+    </message>
+    <message>
+      <source>A partition used for / has to be formatted. Choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>Розділ для / потрібно відформатувати. Виберіть «Форматувати» замість «Залишити».</translation>
     </message>
   </context>
   <context>
@@ -3172,6 +3260,21 @@ The installer will quit and all changes will be lost.</source>
       <extracomment>size[number] filesystem[name]</extracomment>
       <translation>%1  %2</translation>
     </message>
+    <message>
+      <source>EFI</source>
+      <comment>@label</comment>
+      <translation>EFI</translation>
+    </message>
+    <message>
+      <source>Windows</source>
+      <comment>@label</comment>
+      <translation>Windows</translation>
+    </message>
+    <message>
+      <source>Linux</source>
+      <comment>@label</comment>
+      <translation>Linux</translation>
+    </message>
   </context>
   <context>
     <name>PartitionModel</name>
@@ -3291,6 +3394,106 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/gui/PartitionPage.cpp" line="263"/>
       <source>The partition table on %1 already has %2 primary partitions, and no more can be added. Please remove one primary partition and add an extended partition, instead.</source>
       <translation>Таблиця розділів на %1 вже містить %2 основних розділи. Додавання основних розділів неможливе. Будь ласка, вилучіть один основний розділ або додайте замість нього розширений розділ.</translation>
+    </message>
+    <message>
+      <source>Add an EFI system partition: a FAT32 (or FAT16) partition mounted at &lt;strong&gt;%1&lt;/strong&gt; with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Додайте системний розділ EFI: розділ FAT32 (або FAT16), змонтований у &lt;strong&gt;%1&lt;/strong&gt;, із прапорцем &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; cannot be encrypted, because the firmware reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>Системний розділ EFI в &lt;strong&gt;%1&lt;/strong&gt; не можна шифрувати, оскільки мікропрограма читає його до розблокування будь-яких розділів.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>Системний розділ EFI в &lt;strong&gt;%1&lt;/strong&gt; має бути відформатований у FAT32 (або FAT16).</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; is on &lt;strong&gt;%2&lt;/strong&gt;, which does not have a GPT partition table. Put the EFI system partition on a GPT disk, where it can be marked so the firmware finds it.</source>
+      <comment>@info</comment>
+      <translation>Системний розділ EFI в &lt;strong&gt;%1&lt;/strong&gt; розташований на &lt;strong&gt;%2&lt;/strong&gt;, де немає таблиці розділів GPT. Розмістіть системний розділ EFI на диску GPT, де його можна позначити для виявлення мікропрограмою.</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt; needs the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Системний розділ EFI в &lt;strong&gt;%1&lt;/strong&gt; повинен мати прапорець &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>Add a separate partition mounted at &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (or FAT16), not encrypted, and at least %1 MiB. On this computer the boot loader starts the system from there.</source>
+      <comment>@info</comment>
+      <translation>Додайте окремий розділ, змонтований у &lt;strong&gt;/boot&lt;/strong&gt;: FAT32 (або FAT16), незашифрований, розміром щонайменше %1 MiB. На цьому комп’ютері завантажувач запускає систему звідти.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be encrypted, because the boot loader reads it before anything is unlocked.</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/boot&lt;/strong&gt;, не можна шифрувати, оскільки завантажувач читає його до розблокування будь-яких розділів.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be formatted as FAT32 (or FAT16).</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/boot&lt;/strong&gt;, має бути відформатований у FAT32 (або FAT16).</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; has to be at least %1 MiB.</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/boot&lt;/strong&gt;, повинен мати розмір щонайменше %1 MiB.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/boot&lt;/strong&gt;, не може бути логічним томом LVM. Використайте звичайний розділ.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/boot&lt;/strong&gt; cannot be on software RAID. Use a regular partition.</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/boot&lt;/strong&gt;, не може бути на програмному RAID. Використайте звичайний розділ.</translation>
+    </message>
+    <message>
+      <source>The disk &lt;strong&gt;%1&lt;/strong&gt; holding &lt;strong&gt;/boot&lt;/strong&gt; has a GPT partition table, so the boot loader also needs a BIOS boot partition there. Create a small unformatted partition (at least 1 MiB) on it with the &lt;strong&gt;%2&lt;/strong&gt; flag set.</source>
+      <comment>@info</comment>
+      <translation>Диск &lt;strong&gt;%1&lt;/strong&gt;, що містить &lt;strong&gt;/boot&lt;/strong&gt;, має таблицю розділів GPT, тому завантажувачу також потрібен розділ завантаження BIOS на цьому диску. Створіть на ньому невеликий неформатований розділ (щонайменше 1 MiB) із прапорцем &lt;strong&gt;%2&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>New Partition</source>
+      <comment>@title</comment>
+      <translation>Новий розділ</translation>
+    </message>
+    <message>
+      <source>The boot loader writes itself into the first partition with the &lt;strong&gt;%2&lt;/strong&gt; flag on &lt;strong&gt;%1&lt;/strong&gt;, and would overwrite &lt;strong&gt;%3&lt;/strong&gt;. Clear the flag on that partition, or make it an unformatted, unencrypted partition with no mount point.</source>
+      <comment>@info</comment>
+      <translation>Завантажувач записується в перший розділ із прапорцем &lt;strong&gt;%2&lt;/strong&gt; на &lt;strong&gt;%1&lt;/strong&gt; і перезаписав би &lt;strong&gt;%3&lt;/strong&gt;. Зніміть цей прапорець із розділу або зробіть його неформатованим, незашифрованим і без точки монтування.</translation>
+    </message>
+    <message>
+      <source>Add a partition mounted at &lt;strong&gt;/&lt;/strong&gt; for the system.</source>
+      <comment>@info</comment>
+      <translation>Додайте для системи розділ із точкою монтування &lt;strong&gt;/&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be an LVM logical volume. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/&lt;/strong&gt;, не може бути логічним томом LVM. Використайте звичайний розділ; його все одно можна зашифрувати.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; cannot be on software RAID. Use a regular partition; it can still be encrypted.</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/&lt;/strong&gt;, не може бути на програмному RAID. Використайте звичайний розділ; його все одно можна зашифрувати.</translation>
+    </message>
+    <message>
+      <source>The encrypted partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted, and Format would leave it unencrypted. To keep / encrypted, delete it and create a new partition with &lt;strong&gt;Encrypt&lt;/strong&gt; checked.</source>
+      <comment>@info</comment>
+      <translation>Зашифрований розділ, змонтований у &lt;strong&gt;/&lt;/strong&gt;, потрібно відформатувати, але варіант «Форматувати» залишить його незашифрованим. Щоб зберегти шифрування /, видаліть його й створіть новий розділ, увімкнувши &lt;strong&gt;Зашифрувати&lt;/strong&gt;.</translation>
+    </message>
+    <message>
+      <source>The partition mounted at &lt;strong&gt;/&lt;/strong&gt; has to be formatted. Edit it and choose Format instead of Keep.</source>
+      <comment>@info</comment>
+      <translation>Розділ, змонтований у &lt;strong&gt;/&lt;/strong&gt;, потрібно відформатувати. Змініть його й виберіть «Форматувати» замість «Залишити».</translation>
+    </message>
+    <message>
+      <source>To continue, the layout needs these changes:</source>
+      <comment>@info</comment>
+      <translation>Щоб продовжити, внесіть такі зміни до розподілу диска:</translation>
     </message>
   </context>
   <context>
@@ -3483,6 +3686,21 @@ The installer will quit and all changes will be lost.</source>
       <location filename="../src/modules/partition/PartitionViewStep.cpp" line="763"/>
       <source>There are no partitions to install on.</source>
       <translation>Немає розділів для встановлення.</translation>
+    </message>
+    <message>
+      <source>Small EFI system partition</source>
+      <comment>@title</comment>
+      <translation>Малий системний розділ EFI</translation>
+    </message>
+    <message>
+      <source>The EFI system partition at &lt;strong&gt;%1&lt;/strong&gt;, which %3 would share, is only %2 MiB. %3 keeps its boot files there, plus copies for starting from snapshots, and updates rewrite them. A partition this small can run out of room during installation or an update.</source>
+      <comment>@info</comment>
+      <translation>Системний розділ EFI в &lt;strong&gt;%1&lt;/strong&gt;, який спільно використовуватиме %3, має розмір лише %2 MiB. %3 зберігає там файли завантаження та копії для запуску зі знімків, а оновлення перезаписують їх. На такому малому розділі може забракнути місця під час встановлення або оновлення.</translation>
+    </message>
+    <message>
+      <source>To give %1 its own EFI system partition of at least %2 MiB, go back and choose &lt;strong&gt;Manual partitioning&lt;/strong&gt;.</source>
+      <comment>@info</comment>
+      <translation>Щоб виділити для %1 власний системний розділ EFI розміром щонайменше %2 MiB, поверніться й виберіть &lt;strong&gt;Ручний розподіл&lt;/strong&gt;.</translation>
     </message>
   </context>
   <context>
@@ -5441,6 +5659,67 @@ ls -l /home
       <location filename="../src/modules/welcomeq/welcomeq-qt6.qml" line="103"/>
       <source>Donate</source>
       <translation>Підтримати фінансово</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethod::InstallMethodPage</name>
+    <message>
+      <source>Let’s get started</source>
+      <comment>@title</comment>
+      <translation>Почнімо</translation>
+    </message>
+    <message>
+      <source>How should we get your new system ready? Pick the option that fits how you use a computer — you can always add or remove apps later.</source>
+      <comment>@subtitle</comment>
+      <translation>Як підготувати вашу нову систему? Виберіть варіант, що відповідає вашому використанню комп’ютера. Пізніше ви завжди зможете додати або вилучити програми.</translation>
+    </message>
+    <message>
+      <source>Default Apps</source>
+      <comment>@option</comment>
+      <translation>Типові програми</translation>
+    </message>
+    <message>
+      <source>Everything you need for a complete desktop experience. Ideal for new Linux users, family computers, or anyone who wants a fully-equipped system right out of the box.</source>
+      <comment>@option-description</comment>
+      <translation>Усе необхідне для повноцінного робочого столу. Ідеально для нових користувачів Linux, сімейних комп’ютерів або тих, хто хоче одразу отримати повністю оснащену систему.</translation>
+    </message>
+    <message>
+      <source>Customize Your Apps</source>
+      <comment>@option</comment>
+      <translation>Вибрати програми</translation>
+    </message>
+    <message>
+      <source>Hand-pick from a curated selection of popular Linux applications. Perfect if you know what you want or prefer to choose exactly what gets installed.</source>
+      <comment>@option-description</comment>
+      <translation>Виберіть потрібне з добірки популярних програм Linux. Підходить, якщо ви знаєте, чого хочете, або бажаєте самі вирішити, що саме буде встановлено.</translation>
+    </message>
+    <message>
+      <source>Console Mode</source>
+      <comment>@option</comment>
+      <translation>Режим ігрової консолі</translation>
+    </message>
+    <message>
+      <source>The same apps as Default, but your computer boots straight into Steam's gamescope mode like a game console. You can switch to the desktop, and change this anytime in Gaming Mode Setup. The install method may take a few extra minutes.</source>
+      <comment>@option-description</comment>
+      <translation>Ті самі програми, що й у типовому варіанті, але комп’ютер запускається одразу в режимі gamescope Steam, як ігрова консоль. Можна перейти до робочого столу й будь-коли змінити цей вибір у налаштуванні ігрового режиму. Цей спосіб встановлення може тривати на кілька хвилин довше.</translation>
+    </message>
+    <message>
+      <source>OS Only</source>
+      <comment>@option</comment>
+      <translation>Лише ОС</translation>
+    </message>
+    <message>
+      <source>A clean slate with just the base system and desktop. For experienced users who prefer to build their own setup from scratch.</source>
+      <comment>@option-description</comment>
+      <translation>Чистий початок: лише базова система й робочий стіл. Для досвідчених користувачів, які воліють налаштувати все з нуля.</translation>
+    </message>
+  </context>
+  <context>
+    <name>InstallMethodViewStep</name>
+    <message>
+      <source>Get Started</source>
+      <comment>@title</comment>
+      <translation>Початок роботи</translation>
     </message>
   </context>
 </TS>
