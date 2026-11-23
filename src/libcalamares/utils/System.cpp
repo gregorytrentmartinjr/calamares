@@ -287,6 +287,13 @@ System::doChroot() const
     return m_doChroot;
 }
 
+// The failure page shows these details as plain text, so the markup would appear literally.
+static QString
+withoutEmphasis( QString message )
+{
+    return message.remove( QLatin1String( "<i>" ) ).remove( QLatin1String( "</i>" ) );
+}
+
 Calamares::JobResult
 ProcessResult::explainProcess( int ec, const QString& command, const QString& output, std::chrono::seconds timeout )
 {
@@ -305,7 +312,7 @@ ProcessResult::explainProcess( int ec, const QString& command, const QString& ou
     {  //Crash!
         return JobResult::error(
             QCoreApplication::translate( "ProcessResult", "External command crashed." ),
-            QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> crashed." ).arg( command )
+            withoutEmphasis( QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> crashed." ) ).arg( command )
                 + outputMessage );
     }
 
@@ -313,7 +320,7 @@ ProcessResult::explainProcess( int ec, const QString& command, const QString& ou
     {
         return JobResult::error(
             QCoreApplication::translate( "ProcessResult", "External command failed to start." ),
-            QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> failed to start." ).arg( command ) );
+            withoutEmphasis( QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> failed to start." ) ).arg( command ) );
     }
 
     if ( ec == static_cast< int >( ProcessResult::Code::NoWorkingDirectory ) )
@@ -327,7 +334,7 @@ ProcessResult::explainProcess( int ec, const QString& command, const QString& ou
     {
         return JobResult::error(
             QCoreApplication::translate( "ProcessResult", "External command failed to finish." ),
-            QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> failed to finish in %2 seconds." )
+            withoutEmphasis( QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> failed to finish in %2 seconds." ) )
                     .arg( command )
                     .arg( timeout.count() )
                 + outputMessage );
@@ -336,7 +343,7 @@ ProcessResult::explainProcess( int ec, const QString& command, const QString& ou
     //Any other exit code
     return JobResult::error(
         QCoreApplication::translate( "ProcessResult", "External command finished with errors." ),
-        QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> finished with exit code %2." )
+        withoutEmphasis( QCoreApplication::translate( "ProcessResult", "Command <i>%1</i> finished with exit code %2." ) )
                 .arg( command )
                 .arg( ec )
             + outputMessage );
