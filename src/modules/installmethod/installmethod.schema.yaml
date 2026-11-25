@@ -8,7 +8,11 @@ type: object
 properties:
     defaultChoice:
         type: string
-        enum: [ default, custom, console, os-only ]
+        enum: [ default, custom, developer, gaming, console, os-only ]
         default: default
     defaultAppsGroupName:
+        type: string
+    developerGroupName:
+        type: string
+    gamingGroupName:
         type: string
