@@ -18,6 +18,11 @@ definitions:
             properties:
                 name: { type: string }
                 description: { type: string }
+                display: { type: string }
+                selected:
+                    type: boolean
+                    description: starting check state of this package, overriding the
+                        state inherited from its group.
     group:
         type: object
         description: Longer discussion in `netinstall.conf` file under 'Groups Format'

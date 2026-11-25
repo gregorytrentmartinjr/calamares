@@ -76,6 +76,11 @@ public:
      */
     void clearSelections();
 
+    /** @brief Puts every package back to the check state it had when the
+     * model was loaded, after setSelections() or clearSelections() changed it.
+     */
+    void restoreInitialSelections();
+
     PackageTreeItem::List getPackages() const;
     PackageTreeItem::List getItemPackages( PackageTreeItem* item ) const;
 
@@ -148,7 +153,12 @@ private:
      */
     void syncDuplicatePackageSelections();
 
+    /// Records each package's check state once the tree is built.
+    void rememberInitialSelections();
+
     PackageTreeItem* m_rootItem = nullptr;
+
+    QHash< PackageTreeItem*, Qt::CheckState > m_initialSelections;
     PackageTreeItem::List m_hiddenItems;
     QHash< QString, PackageTreeItem::List > m_packagesByName;
 };

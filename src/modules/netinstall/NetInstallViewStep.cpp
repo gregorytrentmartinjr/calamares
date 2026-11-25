@@ -181,6 +181,14 @@ NetInstallViewStep::onActivate()
         return;
     }
 
+    if ( m_skipChangedSelections )
+    {
+        if ( auto* model = m_config.model() )
+        {
+            model->restoreInitialSelections();
+        }
+        m_skipChangedSelections = false;
+    }
     m_widget->onActivate();
 }
 
@@ -237,6 +245,7 @@ NetInstallViewStep::applyInstallMethodChoiceAndAdvance( bool backward )
 
         if ( auto* model = m_config.model() )
         {
+            m_skipChangedSelections = true;
             if ( !preselectGroup.isEmpty() )
             {
                 // Default Apps path — make sure exactly the named group

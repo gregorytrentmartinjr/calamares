@@ -495,6 +495,53 @@ PackageModel::clearSelections()
     }
 }
 
+static void
+collectLeaves( PackageTreeItem* item, QList< PackageTreeItem* >& leaves )
+{
+    for ( int i = 0; i < item->childCount(); i++ )
+    {
+        PackageTreeItem* child = item->child( i );
+        if ( child->childCount() == 0 )
+        {
+            leaves.append( child );
+        }
+        else
+        {
+            collectLeaves( child, leaves );
+        }
+    }
+}
+
+void
+PackageModel::rememberInitialSelections()
+{
+    m_initialSelections.clear();
+    if ( !m_rootItem )
+    {
+        return;
+    }
+    QList< PackageTreeItem* > leaves;
+    collectLeaves( m_rootItem, leaves );
+    for ( auto* leaf : std::as_const( leaves ) )
+    {
+        m_initialSelections.insert( leaf, leaf->isSelected() );
+    }
+}
+
+void
+PackageModel::restoreInitialSelections()
+{
+    // Groups follow their packages, so restoring the packages is enough.
+    for ( auto it = m_initialSelections.cbegin(); it != m_initialSelections.cend(); ++it )
+    {
+        it.key()->setSelected( it.value() );
+    }
+    for ( auto it = m_initialSelections.cbegin(); it != m_initialSelections.cend(); ++it )
+    {
+        emitRowAndAncestorsChanged( indexFor( it.key() ) );
+    }
+}
+
 PackageTreeItem::List
 PackageModel::getPackages() const
 {
@@ -556,6 +603,7 @@ PackageModel::setupModelData( const QVariantList& groupList, PackageTreeItem* pa
         }
         if ( groupMap.contains( "packages" ) )
         {
+            bool packageSetsState = false;
             for ( const auto& packageName : groupMap.value( "packages" ).toList() )
             {
                 if ( Calamares::typeOf( packageName ) == Calamares::StringVariantType )
@@ -567,6 +615,7 @@ PackageModel::setupModelData( const QVariantList& groupList, PackageTreeItem* pa
                     QVariantMap m = packageName.toMap();
                     if ( !m.isEmpty() )
                     {
+                        packageSetsState = packageSetsState || m.contains( "selected" );
                         item->appendChild( new PackageTreeItem( m, PackageTreeItem::PackageTag { item } ) );
                     }
                 }
@@ -574,6 +623,12 @@ PackageModel::setupModelData( const QVariantList& groupList, PackageTreeItem* pa
             if ( !item->childCount() )
             {
                 cWarning() << "*packages* under" << item->name() << "is empty.";
+            }
+            else if ( packageSetsState )
+            {
+                // A package's own `selected` may differ from the group's,
+                // so the group's tri-state has to follow its packages.
+                item->updateSelected();
             }
         }
         if ( groupMap.contains( "subgroups" ) )
@@ -639,6 +694,7 @@ PackageModel::setupModelData( const QVariantList& l )
     // cross-group sync.
     syncDuplicatePackageSelections();
     rebuildPackageNameIndex();
+    rememberInitialSelections();
     endResetModel();
 }
 
@@ -676,6 +732,8 @@ PackageModel::appendModelData( const QVariantList& groupList )
         // in an earlier group, or vice versa.
         syncDuplicatePackageSelections();
         rebuildPackageNameIndex();
+        // Appending can delete items, so the recorded states are taken again.
+        rememberInitialSelections();
 
         endResetModel();
     }

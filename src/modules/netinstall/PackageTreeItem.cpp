@@ -28,6 +28,20 @@ parentCheckState( PackageTreeItem* parent )
     }
 }
 
+/** @brief Starting state of a package given as a map
+ *
+ * An explicit `selected` on the package wins over the parent's state.
+ */
+static Qt::CheckState
+packageCheckState( const QVariantMap& packageData, PackageTreeItem* parent )
+{
+    if ( packageData.contains( "selected" ) )
+    {
+        return Calamares::getBool( packageData, "selected", false ) ? Qt::Checked : Qt::Unchecked;
+    }
+    return parentCheckState( parent );
+}
+
 /** @brief Should a subgroup be marked critical?
  *
  * If set explicitly, then use that, otherwise use the parent's critical-ness.
@@ -60,7 +74,7 @@ PackageTreeItem::PackageTreeItem( const QVariantMap& groupData, PackageTag&& par
     // and toOperation() includes it so the install loop can use it in its
     // per-package status message.
     , m_displayName( Calamares::getString( groupData, "display" ) )
-    , m_selected( parentCheckState( parent.parent ) )
+    , m_selected( packageCheckState( groupData, parent.parent ) )
     , m_description( Calamares::getString( groupData, "description" ) )
     , m_isGroup( false )
     , m_isCritical( parent.parent ? parent.parent->isCritical() : false )

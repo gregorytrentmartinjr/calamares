@@ -80,6 +80,10 @@ private:
      *  bounce in once nextIsReady() fires. */
     bool m_pendingSkipBackward = false;
 
+    /** A forward skip changed the checks; a later Custom visit puts back the
+     *  ones the configuration starts with. */
+    bool m_skipChangedSelections = false;
+
     /** Last step index ViewManager announced as current, tracked via
      *  its currentStepChanged signal. The signal fires AFTER each new
      *  step's onActivate has run, so during our own onActivate this
